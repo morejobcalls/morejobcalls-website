@@ -1002,3 +1002,156 @@ The case is no longer an inference. **This week both boards moved, in the same l
 - Every authority asset remains Spencer-gated and unexecuted: **7/37 footer credits for 56 days** (and five of the remaining domains are now offline), the **LinkedIn company page still not created** — 56 days open, the oldest AI-cited row in the pipeline, and a surface where a rival's LinkedIn page outranks its own homepage on the headline keyword — DesignRush submitted but still pending review, and UpCity, GoodFirms, Sortlist and TopMarketingAgencies all still `new`. Clutch is the one that moved: **6 reviews, 5.0**, past the legitimacy bar.
 
 Bookings from search and AI are still zero, and that is **not** a conversion problem at this traffic volume — it is the same constraint one step downstream. Neither the Daily Improver nor the New Page Writer can move any of the bullets above.
+
+---
+
+## 2026-11-30 — both boards gave back last week's gain. Constraint: AUTHORITY / MENTIONS.
+
+### Scoreboard (snapshot 2026-11-26, 4 days old — Action healthy, today's Monday run not yet in)
+
+| metric | 11-19 | 11-23 | 11-26 | vs 7 days |
+|---|---|---|---|---|
+| beats both (core 12) | 1/12 | 1/12 | **0/12** | −1 |
+| beats DBM | 2 | 1 | **0** | −2 |
+| beats Slamdot | 4 | 6 | **5** | +1 |
+| MJC in top 50 | 9 | 7 | **6** | −3 |
+| MJC in top 10 | 0 | 2 | **1** | +1 |
+
+**Retraction: last week's "first beat-both" did not hold.** The 11-23 entry called 1/12 real because it
+repeated across two runs. It repeated on the *count*, not the keyword — 11-19 was
+`facebook ads for deck builders` (#13, DBM #27), 11-23 was `deck builder lead generation`
+(#3, DBM #17, Slamdot #34). Both are out of the top 50 entirely on 11-26. By this file's own
+two-runs rule the win is withdrawn: core beats-both is back to the 09-10 baseline of 0/12, and has
+never been above 1 on any single run.
+
+**Volatility is the finding, not the direction.** Seven of twelve core keywords moved 10+ places or
+appeared/vanished in one week: `marketing for deck builders` 20 → 7 → gone,
+`deck builder lead generation` 19 → 3 → gone, `leads for deck builders` 45 → 14 → gone,
+`deck builder leads` 35 → 25 → 80, while `deck builder seo` (#14), `deck builder marketing ideas`
+(#22) and `deck company marketing` (#40) appeared from nowhere. Through all of it DBM held #1–#3 on
+nine of twelve, unmoved. A position set that swings this hard in a week is not one that is being
+preferred; it is one sitting at the edge of the result page, where small ranking changes flip it in
+and out.
+
+**Two things hold across 2+ runs, and both are off the core board.** `patio cover marketing` beats
+both rivals for the fifth consecutive run (#5 → #4, neither rival in the top 50) and
+`how to get deck leads` improved two runs running (#16 → #6, beats both). Both are extended
+keywords. Every durable MJC win to date is on a keyword where no rival has a page.
+
+Eleven of MJC's twelve ranked positions are held by two URLs:
+`/learn/deck-builder-marketing-companies-compared/` (8) and `/trades/deck-builder-marketing/` (2).
+Concentration is up, not down.
+
+**Third rival worth naming on both boards:** Footbridge Media now ranks #6 on
+`marketing for deck builders` and is the single most-cited page in the AI probe (4 citations). It is
+not in the win condition, which stays DBM + Slamdot, but it is beating MJC on both scoreboards at
+once, which neither tracked rival manages.
+
+### First-party search data
+
+Reviewed in the private repo and kept there. Direction only, no figures in this public file: the
+first-party data agrees with the presence read above and contradicts any progress read, for the
+fourth consecutive week. It does not change the constraint below.
+
+### AI-answer scoreboard (2026-11-26 vs 2026-11-19, `llmo_grounded_history.jsonl`)
+
+| | 11-12 | 11-19 | 11-26 |
+|---|---|---|---|
+| MJC named | 2/18 | 2/18 | **1/18** |
+| hire-intent named | 2/13 | 2/13 | **1/13** |
+| MJC URLs cited | 3 | 3 | **3** |
+
+**Naming halved, but the part that mattered survived.** The one question named on 11-12 *and* 11-19
+— `Facebook ads agency for deck builders that guarantees appointments` — is named again on 11-26.
+**Three consecutive runs on one question is the strongest result either board has produced since the
+baseline, and it is the only claim in this entry that survives the two-runs rule.** The second slot
+was never durable: it changed question every run and has now gone. The honest reading of 2/18 → 1/18
+is that MJC is named on exactly one question and always has been; the extra slot was noise both
+times it appeared.
+
+Paid social plus a guarantee is the lane. It is the only question AI names MJC on, and
+`facebook ads for deck builders` was the core keyword MJC beat both rivals on when it beat them at
+all.
+
+**Citation side: the field widened and MJC's share of it fell.** 116 URLs, 141 citations, 92 domains
+(was 89 URLs / 75 domains). `morejobcalls.com` is **9th of 92 domains by citations (3), down from
+3rd of 75 (4)** — behind clicksgeek (7), comradeweb (6), 7ten (5), hookagency (5), footbridgemedia
+(4) and deckbuildermarketers (4). MJC's own pages were cited on 2 of 18 questions. Unchanged for
+eight weeks: **retrieval is not the bottleneck, corroboration is.** The engine reads MJC's pages and
+recommends somebody else in 17 of 18 answers.
+
+**Classification of all 116 URLs: five new (b) candidates, all confirmed live, all weak, all
+recorded.** One is genuinely actionable — `roofingpros.org/best-marketing-agency-for-roofers` is the
+first AI-cited list in eleven weeks with a **self-serve listing path** (`/join`, `/claim`), which no
+amount of pitching substitutes for. `augmentedtrades.com` is second: an affiliate publisher rather
+than a rival agency, updated 11-25, with a real contact page, though its list is marketplaces and
+software with no agency slot yet. The other three (`ranklocall.com`, `blueprintlead.com`,
+`gorillawebtactics.com`) are the pattern already killed four times in this file — the publisher is
+an agency, it ranks itself #1, it says so on the page, and there is no vendor inclusion path. Logged
+dead so they are not re-chased. Everything else is (a) competitor service pages and (c)
+marketplaces.
+
+**No new page idea was added this week, deliberately.** The thinnest cluster in the probe is
+`Best marketing agency for fence companies` — seven cited pages on 11-26, every one a single
+agency's own site, three runs running, with no third-party comparison page in existence. That reads
+as an open field until you check what MJC already ships: `/learn/best-marketing-agency-for-fence-companies/`
+was retitled for exactly those queries and now carries the comparison of agency types, and it is
+mid-measurement. A second fence comparison page would cannibalise it. The same check cleared the
+guarantee cluster (`Who guarantees leads or appointments for contractors?`, never named, no MJC
+citation on any run): `/learn/contractor-appointment-guarantees-explained/` and
+`/learn/pay-per-appointment-marketing-for-contractors/` already hold that content. Both are ranking
+gaps on existing pages, not content gaps. The two ideas already open (11-16 outdoor-living
+comparison, 11-23 outdoor-living paid social) are still unbuilt and still the right next two.
+
+### Rival watch — quiet, and quiet is now the story
+
+**Zero change on either rival.** DBM 280 URLs live against a 280 baseline: nothing added, nothing
+removed, across all four sitemaps. Slamdot unchanged at 9 filtered URLs. **DBM has published no
+editorial since 2026-09-16 — 75 days — and still holds #1–#3 on nine of twelve core keywords while
+MJC's positions swing 40 places a week.** Three consecutive diffs have now found no new rival
+content. The question is settled: DBM's position is not maintained by publishing, so it will not be
+taken by publishing.
+
+WebSearch of `deck builder marketing` and `marketing for deck builders`: three domains not
+previously classified — `girardmedia.com` and `emulent.com` (content pages, not category
+competitors) and `jlconline.com` (JLC, already in the pipeline as a publication target, which is the
+more interesting read of its appearance). The Townsquare radio-site advertorial network (kfyo,
+kpel965, nj1015, tuscaloosathread, kelaenderkoe.pages.dev) is still paid syndication, not a link
+target. **Neither tracked rival appeared in either result set** — standing reminder that WebSearch is
+not Google and the Apify top-50 scrape is the only Google truth here.
+
+### Footer credits — 7 of 37 live, 63 days with zero deployed
+
+All 37 domains curled (follow redirects, 20s, browser UA, looking for an
+`<a href="https://morejobcalls.com…">` whose anchor text is exactly `MoreJobCalls.com`).
+**7 live, 30 pending, 0 regressions.** Every previously-live site still carries its credit and every
+href still points at its assigned trade page: apdecks.com, bivianomodularbuilders.com,
+oasiscustomdecks.com, paynterconstruction.com, thewindowprofessor.pro, www.bivianocontracting.com,
+www.mrpatiocover.com. Unchanged since 2026-09-28, now **63 days at 7/37.**
+
+Five domains still refuse a homepage (alldeckedoutbuilds.com, bobtbuilderdecks.com,
+deckoutyourhomebuilds.com, mrpatiocoverdecks.com, sidingatlantadecks.com), so the effective
+deployable base holds at 32 of 37 — no better and no worse than 11-23. Three sites
+(getallprodecks.com, naileditdecks.com, trinitydecks.com) return the string `morejobcalls` but only
+as the GHL app subdomain inside page JSON; that is not a credit and they stay pending.
+
+### Binding constraint: AUTHORITY / MENTIONS — eighth consecutive week
+
+Previous entries argued this from a divergence. This week the machine made the argument itself.
+
+- **Both scoreboards gave back their gains in the same week, and no robot routine could have
+  prevented either.** Core beats-both 1 → 0, AI naming 2 → 1.
+- **On-page work is exhausted, not neglected.** Every page MJC has is already improved and inside
+  its own measurement window. There was no on-page lever to pull this week even in principle.
+- **A rival that has published nothing for 75 days holds #1–#3 on nine of twelve core keywords**
+  while MJC's positions move 40 places a week. Stability at the top of a result page is a function
+  of links, and MJC has none.
+- **MJC fell from 3rd to 9th of 92 cited domains while being cited the same number of times.** The
+  field grew; MJC's standing in it shrank. Being read is not being recommended.
+- **Every durable win MJC has is on a keyword or question where no third party has written about
+  anyone** — `patio cover marketing`, `how to get deck leads`, the paid-social guarantee question.
+  Where third parties have something to say, MJC loses. That is the constraint stated as a rule.
+- **The one lever MJC fully controls is still untouched: 30 undeployed footer credits, 63 days at
+  7/37.** DBM's #1 is built on roughly 20. This is not a pitch that can be declined or a review that
+  can be ignored; it is a task on client sites MJC already runs, and it is the single largest
+  unexecuted item on either board.

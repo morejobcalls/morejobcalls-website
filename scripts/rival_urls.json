@@ -1,6 +1,6 @@
 {
   "_note": "Baseline of rival URLs. The weekly strategist diffs live sitemaps against these lists; anything not present here is a NEW rival page. Sources: deckbuildermarketers.com post/page/learn/case-study sitemaps; www.slamdot.com/sitemap.xml filtered to deck|decking|contractor.",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "baseline_established": "2026-09-14",
   "dbm": [
     "https://deckbuildermarketers.com/",
@@ -295,5 +295,5 @@
     "https://www.slamdot.com/industries/decking/",
     "https://www.slamdot.com/work/sosa-and-sons-general-contractors/"
   ],
-  "last_diff": "2026-11-23 (first diff since 2026-10-26; the 11-02, 11-09 and 11-16 strategist runs did not land a commit in this repo, so this covers four weeks). DBM 280 URLs live (post 123 / page 130 / learn 20 / case-study 7) against a 281-URL baseline: ONE added, TWO removed, all three hiring pages. Added: /digital-marketing-paid-ads-specialist/ (a job posting for a paid-ads specialist). Removed: /marketing-jobs/seo-specialist-digital-marketing-agency/ and /seo-specialist-2026/. ZERO new editorial: no blog post, no learn resource, no case study. **DBM has published nothing readers can see since 2026-09-16 — 68 days — and still holds #1 on five of the twelve core keywords.** Slamdot unchanged at 9 filtered URLs, byte-identical to the 2026-09-10 baseline. Read-through: DBM swapped an SEO hire for a paid-ads hire while publishing nothing, which is the only directional signal in four weeks of sitemaps."
+  "last_diff": "2026-11-30: no change on either rival. DBM 280 URLs live against a 280 baseline — nothing added, nothing removed, across post/page/learn/case-study sitemaps. Slamdot unchanged at 9 filtered URLs. DBM has published no editorial since 2026-09-16 (75 days) and still holds #1-#3 on nine of twelve core keywords, which is the third consecutive diff to find no new rival content."
 }
