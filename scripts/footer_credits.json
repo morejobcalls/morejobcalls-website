@@ -21,7 +21,7 @@
       "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
       "status": "live",
       "note": "verified live 2026-09-28; Elementor footer template #1535, text widget next to the copyright line",
-      "verified": "2026-11-30"
+      "verified": "2026-12-07"
     },
     {
       "domain": "athensdeckpros.com",
@@ -46,7 +46,7 @@
       "platform": "github-pages",
       "target": "https://morejobcalls.com/",
       "status": "live",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "rel": "nofollow noopener",
       "note": "verified live 2026-09-28, 45 pages; 404/feedback/your-ads have no copyright line"
     },
@@ -156,7 +156,7 @@
       "platform": "github-pages",
       "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
       "status": "live",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "rel": "nofollow noopener",
       "note": "verified live 2026-09-28 on apex + oasis-website-s94.pages.dev, 23 pages"
     },
@@ -166,7 +166,7 @@
       "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
       "status": "live",
       "note": "verified live 2026-09-28, 4 pages (repo: 05 - Landing Pages/paynter-website)",
-      "verified": "2026-11-30"
+      "verified": "2026-12-07"
     },
     {
       "domain": "paynterconstructions.com",
@@ -205,7 +205,7 @@
       "target": "https://morejobcalls.com/trades/window-replacement-leads/",
       "status": "live",
       "note": "verified live 2026-09-28, 15 of 15 pages; pricing-event paid LP intentionally excluded",
-      "verified": "2026-11-30"
+      "verified": "2026-12-07"
     },
     {
       "domain": "throldahldeckpros.com",
@@ -237,7 +237,7 @@
       "platform": "github-pages",
       "target": "https://morejobcalls.com/",
       "status": "live",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "rel": "nofollow noopener",
       "note": "verified live 2026-09-28, 20 pages"
     },
@@ -246,13 +246,13 @@
       "platform": "cf-pages",
       "target": "https://morejobcalls.com/trades/patio-cover-marketing/",
       "status": "live",
-      "verified": "2026-11-30",
+      "verified": "2026-12-07",
       "rel": "nofollow noopener",
       "note": "verified live 2026-09-28, 40 pages; paid LPs google-estimate + meta-offer intentionally credit-free; /archive/ still public until next deploy via _dev/ship-lp.sh"
     }
   ],
-  "last_verified": "2026-11-30",
-  "verification": "2026-11-23 sweep of all 37 domains (curl, follow redirects, 20s, browser UA, looking for an <a href=\"https://morejobcalls.com...\"> whose anchor text is exactly MoreJobCalls.com): **7 live, 30 not yet carrying the credit, 0 regressions.** Live and verified today: apdecks.com, bivianomodularbuilders.com, oasiscustomdecks.com, paynterconstruction.com, thewindowprofessor.pro, www.bivianocontracting.com, www.mrpatiocover.com — all seven hrefs match the trade page assigned in this file. Note: this is the first sweep since 2026-10-26; the 11-02, 11-09 and 11-16 strategist runs did not land a commit in this repo. Five domains would not serve a homepage at all on either https or http (000 on two consecutive checks): alldeckedoutbuilds.com, bobtbuilderdecks.com, deckoutyourhomebuilds.com, mrpatiocoverdecks.com, sidingatlantadecks.com. mrpatiocoverdecks.com and sidingatlantadecks.com had both recovered by 2026-10-26 and are down again; alldeckedoutbuilds.com and bobtbuilderdecks.com are newly down. Effective deployable base is 32 of 37 until those resolve.",
-  "last_verified_run": "2026-11-30",
+  "last_verified": "2026-12-07",
+  "verification": "2026-12-07 sweep of all 37 domains (curl, follow redirects, 20s, browser UA, looking for an <a href=\"https://morejobcalls.com...\"> whose anchor text is exactly MoreJobCalls.com): **7 live, 25 not carrying the credit, 5 returning no response, 0 regressions.** Live and re-verified today: apdecks.com, bivianomodularbuilders.com, oasiscustomdecks.com, paynterconstruction.com, thewindowprofessor.pro, www.bivianocontracting.com, www.mrpatiocover.com. Still returning nothing on https (so a credit cannot be deployed until the site is back up): alldeckedoutbuilds.com, bobtbuilderdecks.com, deckoutyourhomebuilds.com, mrpatiocoverdecks.com, sidingatlantadecks.com — alldeckedoutbuilds.com, bobtbuilderdecks.com, deckoutyourhomebuilds.com, mrpatiocoverdecks.com and sidingatlantadecks.com have now failed this check on consecutive weekly sweeps. The count has been 7/37 since 2026-09-28, 70 days, and every one of the 25 absent sites is a site MJC already runs. No site that was live has lost its credit at any point in the programme.",
+  "last_verified_run": "2026-12-07",
   "last_verified_result": "7 of 37 live (unchanged since 2026-09-28 — now 63 days at 7/37); no regressions, every live href still points at its assigned trade page. 30 still pending-va. Effective deployable base holds at 32 of 37: five domains (alldeckedoutbuilds, bobtbuilderdecks, deckoutyourhomebuilds, mrpatiocoverdecks, sidingatlantadecks) still serve no homepage, same five as 2026-11-23. Three sites return the string morejobcalls only as the GHL app subdomain in page JSON, which is not a credit. This is the largest lever MJC fully controls and it has not moved in nine weeks."
 }

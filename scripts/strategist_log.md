@@ -1155,3 +1155,107 @@ Previous entries argued this from a divergence. This week the machine made the a
   7/37.** DBM's #1 is built on roughly 20. This is not a pitch that can be declined or a review that
   can be ignored; it is a task on client sites MJC already runs, and it is the single largest
   unexecuted item on either board.
+
+## 2026-12-07 · Monday
+
+Every Action is green. The Outrank scoreboard, the LLMO probe and the daily reporting all ran on
+schedule; nothing is stale and there is nothing to raise with Apify.
+
+### Google scoreboard — 2026-12-04 snapshot (vs 2026-11-26)
+
+- **Beats both rivals: 2 of 11 core keywords** (was 0). Beats DBM on 2, beats Slamdot on 3.
+- **MJC in the top 50: 5** (was 6). **Top 10: 2.**
+- Trend across eight runs: 0/4 → 0/5 → 0/6 → 1/9 → 1/7 → 0/6 → 0/3 → **2/5**.
+- Movers: `deck builder leads` **#2** with DBM at #46 and Slamdot absent — the strongest core
+  position MJC has ever held. `leads for deck builders` **#3**. On the extended set,
+  `patio cover marketing` **#4** with neither rival in the top 50, `how to get deck leads` **#12**.
+  `deck builder advertising` #43, `deck builder lead generation` #40, `how to get more deck jobs` #46.
+- **2 of 11 is the best reading on this board to date, and it is one run old.** The win condition
+  needs it twice running, so this counts as nothing until the 2026-12-08 run. The six keywords MJC
+  does not appear on at all are unchanged: the four `deck builder marketing` variants,
+  `deck builder seo` and `facebook ads for deck builders`, and DBM holds #1 or #2 on all six.
+
+### Search Console
+
+Direction only in this file. The ten-week pattern has not changed: impressions keep compounding and
+clicks do not follow. The first-party data and the rank tracker agree for once, and they agree on the
+same thing — MJC is being shown on the second and third pages of a lot more searches than it was in
+September. Figures stay in the private reporting.
+
+### AI-answer scoreboard — 2026-12-04 grounded run (vs 2026-11-26)
+
+- **MJC named 2 of 18** (was 1). **Hire-intent 2 of 13** (was 1). **MJC URLs cited 2** (was 3).
+- Six runs: 1 → 2 → 2 → 1 → 1 → **2**. The floor is 1 and the ceiling is 2, and it has been for six
+  weeks. Nothing here is a trend yet in either direction.
+- 110 cited URLs, 89 domains, 134 citations. **MJC is 10th of 89 on 3 citations**, back up from 26th
+  on the 12-01 run and still below the 3rd of 74 it held on 11-19.
+- **The mechanism is no longer in doubt. MJC was named on exactly the two questions where one of its
+  own pages was cited, and on none of the other sixteen.** Both are the same question in two phrasings
+  ("best marketing company for deck builders", "best deck builder marketing agency 2026") and both
+  citations are the same two pages, `/learn/best-marketing-agency-for-deck-builders/` and
+  `/learn/deck-builder-marketing-companies-compared/`. Nothing else MJC owns got read.
+- Open field worth naming: **"Who guarantees leads or appointments for contractors?"** is hire intent,
+  cited seven pages, and all seven are a single vendor's own guarantee page. The answer named three
+  marketplaces and not one agency. That question sits directly on MJC's differentiator and MJC has no
+  page on the wording of a guarantee — filed as an idea.
+
+### AI-cited pages added to the pipeline
+
+Three, from the 2026-12-04 citation set. One roster-inclusion target: **ActiveProspect**'s
+"where to buy home improvement leads" — a software publisher, so no self-ranking conflict, naming five
+providers of which every one is a shared-lead marketplace. Two **data-citation** targets rather than
+inclusion targets: **Blue Grid Media** and **LeadClaw**, the two top-cited pages on "how much should a
+contractor pay per lead", both competing publishers, both running cost tables that are either borrowed
+or unsourced. Rejected and recorded: VCloud9 (its "alternatives" are channels, not providers) and
+BSPKN (names one agency, its own). Planyard's top-10 list is the only unworked genuine listicle in the
+set and its safety check was rate-limited today, so it is flagged for recheck rather than pitched.
+
+### Rivals
+
+Quiet for a fourth consecutive diff. DBM added exactly one URL and it is a **remote account-manager job
+posting** — 281 live against a 280 baseline, nothing removed. No editorial since 2026-09-16, which is
+82 days, and they still hold #1 or #2 on six of eleven core keywords. Slamdot unchanged at 9 filtered
+URLs. The hire is the only signal: they are adding delivery staff, not pages. Top-10 sweeps on both
+head terms returned neither rival's own domain nor MJC — DBM appears only through its DesignRush profile.
+New in those top 10s: girardmedia.com, a second Socius slot, and a radio-station network syndicating one
+identical "deck builder digital marketing" page across five Townsquare domains.
+
+### Footer credits
+
+**7 of 37 live, 0 regressions, 5 sites returning nothing on https.** Re-verified live today: apdecks,
+bivianomodularbuilders, oasiscustomdecks, paynterconstruction, thewindowprofessor.pro,
+www.bivianocontracting, www.mrpatiocover. The count has been 7 since 2026-09-28 — **70 days.**
+
+### The week
+
+Shipped: two improvement passes on existing pages, a new /deckbuild/ webinar registration page for the
+9 December session with OG tags and SMS consent, and ten new authority rows. Nothing is due for
+measurement yet; the earliest measure date falls on 14 December.
+
+**The new-page pipeline has shipped nothing since 2026-11-16, three weeks.** The cause is a single
+queued row that has now failed the quality review on nine attempts since 11-12 with an identical score
+every time, where the last three write-ups all reach the same conclusion: the research, proof and
+structure clear the bar and the remaining notes are about the locked page template and standing
+conventions the writer is not allowed to change. Unblocking it is a decision, not a writing problem,
+and the decision is Spencer's.
+
+### Binding constraint: AUTHORITY / MENTIONS — ninth consecutive week
+
+The board moved up this week, and it moved up in exactly the places that prove the point rather than
+soften it.
+
+- **Every position MJC gained is on a query no third party has written about.** `deck builder leads`
+  #2, `leads for deck builders` #3, `patio cover marketing` #4, `how to get deck leads` #12. On the six
+  core keywords where third parties have published — the `deck builder marketing` variants, `deck builder
+  seo`, `facebook ads for deck builders` — MJC is not in the top 50 and a rival that has published
+  nothing for 82 days is #1 or #2 on all six. That is the constraint stated as a rule, and this week it
+  was stated twice.
+- **The AI board now has a measured mechanism, and it is a ranking mechanism.** Named on 2 of 18, and
+  both are the two questions where MJC's own page was cited. No page cited, no mention. Of 89 cited
+  domains MJC is 10th. Being read is not being recommended, and the way into the other sixteen answers
+  is to be on somebody else's page.
+- **The one lever that needs no one's permission is still 70 days untouched: 25 absent footer credits
+  on sites MJC already runs.** DBM's #1 is built on roughly 20. Five more of those sites are simply down.
+- **This week authority was also the thing that stopped content.** Three weeks of zero new pages trace
+  to one blocked row, and on-page work remains exhausted rather than neglected: every page MJC owns is
+  inside its own measurement window, and the first one to report does so on 14 December.
