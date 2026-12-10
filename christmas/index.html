@@ -41,6 +41,14 @@ a.btn:focus-visible{outline:3px solid #8A6929;outline-offset:3px}
 .step b{display:block;font-family:Poppins,Arial,sans-serif;font-size:22px;color:#D9A84E}
 .fine{margin-top:28px;font-size:15px;color:#6B655C}
 .fine p+p{margin-top:8px}
+.countdown{display:flex;align-items:center;gap:10px;margin:26px 0 4px;flex-wrap:wrap}
+.countdown .lbl{font-size:14px;font-weight:600;color:#4E4A44;margin-right:4px}
+.unit{background:#141414;color:#fff;border-radius:10px;width:66px;padding:10px 0 8px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.unit .n{display:block;font-size:26px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.unit .t{display:block;margin-top:5px;font-size:9.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#bdbdbd}
+.colon{font-weight:700;color:#b9b3a8;font-size:22px;margin-top:-14px}
+.ended{display:none;margin:26px 0 4px;background:#141414;color:#fff;font-weight:600;border-radius:999px;padding:10px 20px;width:max-content;max-width:100%}
+@media(max-width:560px){.unit{width:58px}.unit .n{font-size:22px}.colon{display:none}.countdown{gap:7px}.countdown .lbl{width:100%}}
 @media(max-width:760px){.grid{grid-template-columns:1fr}.plans{order:-1}.steps{grid-template-columns:1fr}.wrap{padding-top:32px}}
 </style>
 </head>
@@ -49,6 +57,15 @@ a.btn:focus-visible{outline:3px solid #8A6929;outline-offset:3px}
 <p class="eyebrow">MoreJobCalls × DeckBuild · for deck builders who want it done for them</p>
 <h1>The 100-in-100 plan</h1>
 <p class="sub">Everything from the webinar, built and run for you. Offer ends Sunday, December 13 at 11:59 PM Pacific.</p>
+
+<div class="countdown" data-countdown aria-live="off">
+<span class="lbl">Offer ends in</span>
+<div class="unit"><span class="n" data-d>00</span><span class="t">Days</span></div><span class="colon">:</span>
+<div class="unit"><span class="n" data-h>00</span><span class="t">Hours</span></div><span class="colon">:</span>
+<div class="unit"><span class="n" data-m>00</span><span class="t">Minutes</span></div><span class="colon">:</span>
+<div class="unit"><span class="n" data-s>00</span><span class="t">Seconds</span></div>
+</div>
+<div class="ended" data-ended>This offer has ended.</div>
 
 <div class="grid">
 <section class="box">
@@ -102,5 +119,25 @@ a.btn:focus-visible{outline:3px solid #8A6929;outline-offset:3px}
 <p>Already a MoreJobCalls client, or want something different? Email chung@morejobcalls.com and we’ll call you.</p>
 </div>
 </main>
+<script>
+(function(){
+  // Offer ends Sunday, December 13, 2026, 11:59 PM Pacific (PST, UTC-8) = end of that minute, 2026-12-14 08:00 UTC
+  var END = Date.UTC(2026, 11, 14, 8, 0, 0);
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  var cd = document.querySelector('[data-countdown]'), ended = document.querySelector('[data-ended]');
+  var el = { d: cd.querySelector('[data-d]'), h: cd.querySelector('[data-h]'), m: cd.querySelector('[data-m]'), s: cd.querySelector('[data-s]') };
+  function tick(){
+    var diff = END - Date.now();
+    if (diff <= 0) { cd.style.display = 'none'; ended.style.display = 'block'; return false; }
+    var s = Math.floor(diff / 1000);
+    var d = Math.floor(s / 86400); s -= d * 86400;
+    var h = Math.floor(s / 3600); s -= h * 3600;
+    var m = Math.floor(s / 60); s -= m * 60;
+    el.d.textContent = pad(d); el.h.textContent = pad(h); el.m.textContent = pad(m); el.s.textContent = pad(s);
+    return true;
+  }
+  if (tick()) { var iv = setInterval(function(){ if (!tick()) clearInterval(iv); }, 1000); }
+})();
+</script>
 </body>
 </html>
