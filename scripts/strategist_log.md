@@ -1259,3 +1259,165 @@ soften it.
 - **This week authority was also the thing that stopped content.** Three weeks of zero new pages trace
   to one blocked row, and on-page work remains exhausted rather than neglected: every page MJC owns is
   inside its own measurement window, and the first one to report does so on 14 December.
+
+---
+
+## 2026-12-14 · Weekly strategist
+
+### Google scoreboard (snapshot 2026-12-11, Action healthy)
+
+**Beats both: 2 of 12** (was 4 of 12 on 12-08, 2 of 12 on 12-04). Beats DBM 2 · beats Slamdot 9 ·
+MJC in top 50: 10 of 12 · **MJC in the top 10: 6 of 12, the best reading on record.**
+
+Trend of beats-both / top-50: 11-16 0/6 → 11-19 1/9 → 11-23 1/7 → 11-26 0/6 → 12-01 0/3 →
+12-04 2/5 → 12-08 4/10 → **12-11 2/10**.
+
+The headline number went down and the board underneath it went up, which is the same split as last
+week only sharper. Ten of twelve core keywords now return an MJC page and six of them are top-ten:
+`marketing for deck builders` #5, `leads for deck builders` #6, `how to get more deck jobs` #6,
+`deck contractor marketing` #7, `deck builder advertising` #8, `best marketing agency for deck
+builders` #9. Two of those are new entries this run. The reason beats-both fell anyway is that DBM
+holds a position above MJC on ten of the twelve, mostly #2 to #6, and MJC's gains are arriving
+underneath it rather than past it.
+
+Holding across 2+ runs, so counted as real: `deck builder advertising` (43 → 12 → 8),
+`leads for deck builders` (3 → 7 → 6), `marketing for deck builders` (none → 39 → 5).
+Single-run and not yet counted: `how to get more deck jobs` 47 → 6, `deck contractor marketing`
+none → 7, `best marketing agency for deck builders` none → 9. Moving the wrong way:
+`deck builder leads` 2 → 7 → 20 and `deck builder seo` 6 → 31, both of which were top-ten a
+fortnight ago. `deck builder marketing`, `deck builder marketing agency`, `deck company marketing`,
+`decking leads`, `fence company marketing` and `outdoor living contractor marketing` still return no
+MJC page in the top 50.
+
+### Search Console (pulled 2026-12-12, 28 days to 12-09)
+
+**38 clicks on 13,646 impressions**, against 25 clicks on 12,534 impressions in the window ending
+12-01. Clicks +13 (+52%), impressions +1,112 (+9%). First-party data agrees with the rank tracker
+this week: positions improved and, for the first time in six weeks, clicks moved with them.
+
+Clicks are still concentrated at the top of the site — homepage 17 (position 5.6), /about/ 8
+(position 9.6) — and the pages with the impressions have no clicks to show for them:
+/contractor-seo-agency/ 828 impressions at position 18.5 for 2 clicks, /trades/deck-builder-marketing/
+495 impressions at position 36.9 for 1. That is the position-25-to-40 problem the Improver raised on
+12-09, unchanged.
+
+### Organic funnel (last 7 / last 28 days)
+
+7 days: 18 visitors from search or AI, 1 CTA click, 5 reached apply, **0 booked**.
+28 days: 57 visitors, 5 CTA clicks, 8 reached apply, **0 booked**.
+Top landing pages, 28 days: `/` 27, `/about/` 8, then a tail of ones and twos across
+/trades/roofing-leads/, /learn/fence-company-advertising/ and /learn/deck-builder-winter-marketing/.
+Booking attribution counts a visitor who touched search or AI at any point before booking, so these
+are influence counts, not sole-cause counts; at this volume the honest read is that the search and AI
+channel is not yet producing bookings at all, in either direction.
+
+### AI-answer scoreboard (grounded probe 2026-12-11, Action healthy)
+
+**MJC named 0 of 18** (was 2 of 18 on 12-04, 1 of 18 on 12-08). Hire-intent **0 of 13**.
+MJC URL cited: 1. A clean sweep of zeroes, and the first one since the grounded probe started.
+
+Run-to-run this metric has sat at 0, 1 or 2 out of 18 every single time since 11-05, so a one-run
+drop from 2 to 0 is inside the noise and is not called a reversal. What is not noise is the ceiling:
+across eleven grounded runs the best reading has been 2 of 18, and the mechanism behind every single
+naming has been the same one — MJC gets named on a question only when an MJC page is among the cited
+sources. On 12-11 exactly one MJC URL was cited (`/learn/best-marketing-agency-for-deck-builders/`,
+on "What is the best marketing company for deck builders?") and the answer still did not name the
+brand. Of roughly 115 cited URLs this run, one is ours.
+
+Most-cited this run: footbridgemedia.com (4 on one URL, 6 across the domain), deckfencemarketers.com
+(4), contractingempire.com (3), then sociusmarketing, DesignRush's DBM profile, contractorgorilla,
+midasmediafirm, 7ten.marketing, comradeweb, Housecall Pro, Abstrakt, elev8operations, Clicks Geek,
+Service Allies, Rega and minyona at 2 each. Named rivals in the answers are still the marketplaces:
+Angi 8, HomeAdvisor 8, Footbridge 6, Thumbtack 6, Hook Agency 4.
+
+**Citation classification, 2026-12-11 snapshot.** Every cited URL was read against the pipeline.
+The overwhelming majority are (a) single-agency service pages — the long tail of one-trade agency
+sites that have no inclusion path at all — and the (b) third-party lists in the set are, with two
+exceptions, already rows in `scripts/authority_pipeline.md` (7ten, Construction Lead Pro, Clicks Geek,
+Housecall Pro, Abstrakt, TopMarketingAgencies, hardscapemarketingcrew, WebFX, Thrive, Wildnet,
+DesignRush, Labtorio, Fervor, LeadsNow, S&J, Contractor Lead Partners, MyQuoteIQ, Jobber,
+20MinuteMarketing, SatelliteQuotes, vCloud9, BeSeen, Improve & Grow, Minyona, Adapt Digital).
+
+**Two new (b) rows added this week, both verified before adding:**
+- The Headline Theory, "Best Lead Generation Companies for Commercial Contractors" — live
+  (WebFetch, published 2026-11-13, six entries), cited for "Who guarantees leads or appointments for
+  contractors?". The publisher ranks itself #1 on its own list, so this is a low-odds filler pitch
+  and is tagged as such.
+- LinkedIn Pulse, "11 Best Lead Generation Directories for Contractors" — HTTP 200, cited for the
+  same question. Author article, so the only route in is a comment or a message to the author.
+
+Checked and **not** added: builtrightdigital.com's roofing-agency roundup and Angi-alternatives page
+both return HTTP 520 from the origin, so neither could be confirmed live; rankcompass.com returns 403;
+getthereferral.com, savullc.com, smartcustomer.com and xvelopers.com are informational or
+single-product review pages with no roster to join — xvelopers was read in full and names no
+alternatives at all.
+
+**No new page ideas added this week, and that is the finding.** Every thin cluster in the probe
+already has either an MJC page or a logged idea: "Who guarantees leads or appointments for
+contractors?" (6 cited pages, the thinnest hire-intent cluster) is covered by the 12-07 idea and by
+/learn/contractor-appointment-guarantees-explained/; "What's the best lead generation service for
+contractors?" (5 cited, all five already pipeline rows) is covered by
+/learn/lead-generation-companies-for-contractors/; "Best way to get exclusive appointments" is
+covered by /learn/pay-per-appointment-marketing-for-contractors/ and /learn/cost-per-appointment/.
+The clusters are not uncovered. The pages are not cited.
+
+### Rival watch
+
+**Quiet, and extending.** DBM: 281 URLs live against 281 in the baseline — zero new, zero removed
+across post, page, learn and case-study sitemaps. Slamdot: 9 deck/decking/contractor URLs, unchanged.
+DBM has published no new content since the 2026-09-14 baseline, 91 days, and the single URL it added
+in that time was a job posting.
+
+WebSearch on "deck builder marketing" and "marketing for deck builders": no new agency domain of
+consequence. The recurring names are Footbridge Media (two URLs), Socius, Clicks Geek, Comrade,
+WebFX and DBM's DesignRush profile — all already tracked. Worth noting as a tactic rather than a
+threat: a syndicated "deck builder digital marketing" page is running across a network of Townsquare
+Media radio-station domains (nj1015.com, kpel965.com, tuscaloosathread.com, kfyo.com, wbsm.com),
+the same page on each.
+
+### The week
+
+Shipped: four Improver passes on existing pages (/trades/pool-builder-marketing/ gained a published
+cost section and three cost FAQs; "exclusive contractor leads" handed to the service page; the brand
+search split between the homepage and the agency page; the agency page given its own keyword), plus
+seven new authority rows across two prospector passes. **The new-page pipeline unblocked:**
+/learn/contractor-website-design/ published 2026-12-09 after nine attempts and four weeks stuck, and
+/learn/roofing-ads/ is scheduled for today. Also live off the SEO track: /christmas/, /deckbuild/ and
+/deckbuild/replay/ for the 100-in-100 webinar.
+
+Gate: 1 new page in 7 days against a cap of 3. 69 of 118 pages carry a flag, but only 25 are claim
+work — 17 retired money-back guarantee, 7 MJC pricing, 1 ownership claim — and the other 53 are the
+standing voice flag plus 3 tracker flags. Every scheduled Action ran green this week: rank tracker,
+LLMO probe, gate, Search Console, publish.
+
+Nothing was due for measurement. The earliest pending measure date is 17 December; the 7 and 9
+December re-measures were pulled and written up last week and all three reported the same thing —
+on-page work moves position reliably and produces no clicks from page three.
+
+24 owner questions are open. The nine-entry row-44 series resolved itself on 12-07 when the page
+shipped; the substantive ones left are the two first-party numbers (show rate and cost per sat
+appointment), the client job photos, the gate's pricing-pattern collision, and the 12-09 strategy
+question about whether the Improver should stop working position-30 pages.
+
+### Binding constraint: AUTHORITY / MENTIONS — tenth consecutive week
+
+Three things happened this week and all three point the same way.
+
+- **MJC now ranks, and DBM still sits above it.** Top-ten on six of twelve core keywords is the best
+  reading the board has produced, and beats-both still fell to 2. The gap is not visibility any more;
+  it is that a rival which has published nothing in 91 days holds a higher position on ten of twelve
+  terms off its link profile alone. On-page work got MJC into the top ten. It is not going to get MJC
+  past a DR 28 domain sitting at #2.
+- **The AI board returned its first clean zero, and the mechanism is unchanged.** One MJC URL among
+  ~115 citations. Being cited once was not enough to get named even that once. Every naming this
+  programme has ever recorded came from an MJC page being in the source set, and the way into the
+  other seventeen answers is to be on somebody else's page — the pages AI already reads are
+  single-agency sites with no door, and the lists that do have doors are almost all pitched and
+  waiting.
+- **The one lever that needs nobody's permission is now 77 days untouched.** 7 of 37 footer credits
+  live, unchanged since 2026-09-28, zero regressions. 30 sites MJC already runs are carrying no
+  credit. DBM's #1 is built on roughly 20 of exactly this. Of the three GHL-funnel domains whose HTML
+  mentions morejobcalls.com, all three are the app form-config payload, not a link.
+
+Content is no longer the thing in short supply: the pipeline unblocked, the gaps are covered, and the
+pages rank. What is in short supply is anyone else saying the name.
