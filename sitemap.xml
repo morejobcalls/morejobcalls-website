@@ -260,7 +260,7 @@
 
   <url>
     <loc>https://morejobcalls.com/learn/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -700,6 +700,12 @@
   <url>
     <loc>https://morejobcalls.com/learn/marketing-for-window-and-door-companies/</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://morejobcalls.com/learn/roofing-marketing-case-study/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
