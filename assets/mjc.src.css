@@ -225,7 +225,8 @@ details.depth[open] > summary:after { content: "\2013"; }
 .pb-checks li { position: relative; padding-left: 28px; margin-bottom: 8px; font-weight: 600; color: var(--charcoal); }
 .pb-checks li::before { content: "\2713"; position: absolute; left: 0; top: 0; width: 20px; height: 20px; border-radius: 50%; background: var(--gold); color: var(--charcoal); font-size: 12px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
 .pb-hero .pb-form, .pb-hero .pb-success { margin: 24px 0 0; max-width: 520px; }
-.pb-hero .pb-form input[type=email] { font-size: 17px; padding: 15px 16px; }
+.pb-hero .pb-form input[type=email], .pb-hero .pb-form input[type=text] { font-size: 17px; padding: 15px 16px; }
+.pb-hero .pb-form label + input + label { margin-top: 12px; }
 .pb-hero .pb-form button { font-size: 17px; padding: 16px; }
 .pb-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 12px 0; }
 .pb-actions .btn-primary, .pb-actions .btn-secondary { margin: 0; }

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Job Calls Playbook (Free) | More Job Calls</title>
-    <meta name="description" content="Free playbook for deck builders, roofers, fence companies and other home-service contractors: how to fill your calendar with exclusive sales appointments instead of shared leads. The system, the math, an agency scorecard and real results. Email only, no call required.">
+    <meta name="description" content="Free playbook for deck builders, roofers, fence companies and other home-service contractors: how to fill your calendar with exclusive sales appointments instead of shared leads. The system, the math, an agency scorecard and real results. Name and email only, no call required.">
     <link rel="canonical" href="https://morejobcalls.com/playbook/">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -105,12 +105,14 @@ fbq('track', 'PageView');
                 <li>A 9-point scorecard for hiring any marketing agency</li>
             </ul>
             <form class="lead-card pb-form" id="pbForm" novalidate>
+            <label for="pb-name">First name</label>
+            <input id="pb-name" name="first_name" type="text" autocomplete="given-name" placeholder="Your first name" required>
             <label for="pb-email">Your email</label>
             <input id="pb-email" name="email" type="email" autocomplete="email" placeholder="you@yourcompany.com" required>
             <div class="pb-hp" aria-hidden="true"><label for="pb-website">Leave this empty</label><input id="pb-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-            <p class="pb-err" id="pbErr" role="alert">That email doesn't look right. Mind checking it?</p>
+            <p class="pb-err" id="pbErr" role="alert">Add your first name and a real email, and it's yours.</p>
             <button type="submit">Get the Free Playbook &rarr;</button>
-            <p class="g-line"><strong>No call required.</strong> Just your email. No phone number, no sales call, no strings.</p>
+            <p class="g-line"><strong>No call required.</strong> Just your name and email. No phone number, no sales call, no strings.</p>
         </form>
             <div class="lead-card pb-success" id="pbSuccess" aria-live="polite">
                 <h3>It's yours.</h3>

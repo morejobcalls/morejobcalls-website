@@ -31,12 +31,14 @@ var PLAYBOOK_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/X6hS5G8dc
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var email = (form.email.value || '').trim();
+    var firstName = (form.first_name ? form.first_name.value : '').trim();
     // Honeypot: bots fill every field. Pretend it worked, send nothing.
     if (form.website && form.website.value) { showSuccess(); return; }
+    if (!firstName) { err.style.display = 'block'; form.first_name.focus(); return; }
     if (!EMAIL_RE.test(email)) { err.style.display = 'block'; form.email.focus(); return; }
     err.style.display = 'none';
 
-    var payload = { email: email, source: 'playbook', page: location.pathname };
+    var payload = { first_name: firstName, email: email, source: 'playbook', page: location.pathname };
     var u = utms(); for (var k in u) payload[k] = u[k];
 
     if (PLAYBOOK_WEBHOOK_URL) {
