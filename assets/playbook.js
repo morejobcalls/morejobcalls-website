@@ -1,10 +1,9 @@
-/* Free Deck Builder Appointment Playbook: email-only form on /playbook/ (2026-12-17).
+/* Free Job Calls Playbook: email-only form on /playbook/ (2026-12-17).
    Posts {email, source, page, utm_*} to a dedicated GHL inbound webhook, then shows the download.
    The download is never gated on the POST: the success state shows immediately either way. */
 
-// TODO(Spencer): create a dedicated GHL inbound-webhook workflow for the playbook (tag it, e.g. "playbook-download")
-// and paste its URL here. Do NOT reuse the site survey webhook. While this is empty, no data is sent anywhere.
-var PLAYBOOK_WEBHOOK_URL = '';
+// GHL workflow "01.5 Lead | Playbook Opt-In" (MJC location), its own Inbound Webhook trigger. Never reuse the survey webhook.
+var PLAYBOOK_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/X6hS5G8dcD7NqDBOVDNP/webhook-trigger/7fc86d04-9e34-4e59-876b-0f76da40b571';
 
 (function () {
   var form = document.getElementById('pbForm');
@@ -42,15 +41,17 @@ var PLAYBOOK_WEBHOOK_URL = '';
 
     if (PLAYBOOK_WEBHOOK_URL) {
       try {
+        // GHL only parses urlencoded from a browser (JSON under no-cors is downgraded to text/plain and dropped).
         fetch(PLAYBOOK_WEBHOOK_URL, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: new URLSearchParams(payload).toString(),
           keepalive: true
         }).catch(function () {});
       } catch (x) {}
     }
-    try { if (typeof window.fbq === 'function') fbq('track', 'Lead', { content_name: 'playbook' }); } catch (x) {}
+    try { if (typeof window.fbq === 'function') fbq('trackCustom', 'PlaybookDownload', { content_name: 'job-calls-playbook' }); } catch (x) {}
     try { if (window.mjcJourney) mjcJourney.track('cta_click', { label: 'playbook-download ' + location.pathname }); } catch (x) {}
     showSuccess();
   });
