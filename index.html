@@ -223,6 +223,7 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .hero .trustrow b{color:var(--charcoal)}
 .hero .trustrow svg{width:66px;height:12px;flex:none}
 .leadcard{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px -24px rgba(0,0,0,.25);padding:28px 26px}
+.leadcard .lc-sub{font-size:12.5px;color:var(--ink-2);text-align:center;margin:-12px 0 6px}
 .leadcard h2,.leadcard h3{font-size:15px;font-weight:700;text-align:center;margin-bottom:18px;line-height:1.4}
 .leadcard label{display:block;font-size:12px;font-weight:700;color:var(--ink-2);margin:12px 0 5px}
 .leadcard input{width:100%;border:none;border-bottom:1.5px solid var(--pebble);padding:10px 2px;font-size:15px;font-family:Inter,sans-serif;outline:none;background:transparent}
@@ -608,7 +609,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <p class="fine">45 minutes on Google Meet. We'll tell you exactly what we'd run in your market, and what it costs.</p>
   </div>
   <form class="leadcard" id="heroForm" onsubmit="return svPrefillOpen(event)">
-    <h2>For deck &amp; outdoor living companies looking to scale</h2>
+    <h2>See if we can take on your area</h2>
+    <p class="lc-sub">For home-service contractors doing $500K+</p>
     <label for="hfName">Full name</label><input id="hfName" type="text" autocomplete="name" placeholder="Full name" required>
     <label for="hfEmail">Email</label><input id="hfEmail" type="email" autocomplete="email" placeholder="you@company.com" required>
     <label for="hfPhone">Phone</label><input id="hfPhone" type="tel" autocomplete="tel" placeholder="(555) 123-4567" required>
