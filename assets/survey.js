@@ -411,7 +411,14 @@ function svPrefillOpen(e, which) {
     e.preventDefault();
     window.__svInject();
     try { if (window.mjcJourney) mjcJourney.track('cta_click', { label: (u.searchParams.get('utm_content') || 'cta') + ' ' + location.pathname }); } catch (x) {}
+    // Carry over anything the visitor already typed on this page (e.g. the playbook form's first name + email).
+    try {
+      var put = function (id, el) { var t = document.getElementById(id); if (t && !t.value && el && el.value) t.value = el.value.trim(); };
+      put('svFirst', document.querySelector('input[name="first_name"]:not([id^="sv"])'));
+      put('svEmail', document.querySelector('input[type="email"]:not([id^="sv"])'));
+    } catch (x) {}
     openSurveyModal();
+    svCheck4();
   }, true);
 })();
 
