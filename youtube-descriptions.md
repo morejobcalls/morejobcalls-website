@@ -19,7 +19,7 @@ In this video I break down:
 
 This is a real campaign from a real client. No stock footage. No made-up numbers. Full breakdown.
 
-📞 Want this for your business? Book a free strategy call: https://apply.morejobcalls.com/yt
+📞 Want this for your business? Book a strategy session: https://apply.morejobcalls.com/yt
 🔔 Subscribe for weekly contractor marketing breakdowns: https://www.youtube.com/@spencerwrightofficial
 
 More case studies and free training: https://apply.morejobcalls.com/yt
@@ -44,7 +44,7 @@ This video shows the full campaign data from a real client's ad account. I walk 
 
 If you're spending money on ads and not seeing results close to this, something fundamental is broken. This video shows what it should look like.
 
-📞 Book a free strategy call: https://apply.morejobcalls.com/yt
+📞 Book a strategy session: https://apply.morejobcalls.com/yt
 🔔 New contractor marketing videos every week: https://www.youtube.com/@spencerwrightofficial
 
 More case studies: https://apply.morejobcalls.com/yt
@@ -119,7 +119,7 @@ This is what scaling looks like for a home service contractor when the system is
 
 Most contractors want more leads. What they actually need is a system. This is what that looks like.
 
-📞 Book a free strategy call: https://apply.morejobcalls.com/yt
+📞 Book a strategy session: https://apply.morejobcalls.com/yt
 🔔 Subscribe: https://www.youtube.com/@spencerwrightofficial
 
 All case studies: https://apply.morejobcalls.com/yt
@@ -171,7 +171,7 @@ In 14 days, cost-per-lead dropped to $30. That's a 92.5% reduction. Here's exact
 
 Every change is shown. Every number is real. No theory — just what moved the needle.
 
-📞 Book a free call to see what your CPL could be: https://apply.morejobcalls.com/yt
+📞 Book a strategy session to see what your CPL could be: https://apply.morejobcalls.com/yt
 🔔 Subscribe: https://www.youtube.com/@spencerwrightofficial
 
 More contractor marketing breakdowns: https://apply.morejobcalls.com/yt
@@ -197,7 +197,7 @@ These four mistakes are responsible for the vast majority of failed contractor a
 
 Fix these four things and your results change immediately. This video walks through each mistake and shows exactly what to do instead — with real examples from contractor accounts.
 
-📞 Free strategy call — we'll audit your current ads: https://apply.morejobcalls.com/yt
+📞 Strategy session: we'll audit your current ads: https://apply.morejobcalls.com/yt
 🔔 Subscribe for weekly contractor marketing: https://www.youtube.com/@spencerwrightofficial
 
 Free training library: https://apply.morejobcalls.com/yt
