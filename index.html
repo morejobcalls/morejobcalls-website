@@ -190,10 +190,14 @@ section{padding:80px 0}
 .lede{font-size:18px;color:var(--ink-2);max-width:62ch}
 .center .lede{margin:0 auto}
 /* top strip */
-.topstrip{background:var(--charcoal);color:#fff;font-size:12.5px;padding:9px 0}
-.topstrip .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.topstrip b{color:var(--gold)}
-@media(max-width:1180px){.topstrip .wrap span:last-child{display:none}}
+.topstrip{background:var(--charcoal);color:rgba(255,255,255,.78);font-size:12.5px;font-weight:500;padding:11px 0}
+.topstrip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.topstrip b{color:#fff;font-weight:800}
+.topstrip i{font-style:normal;color:var(--gold);margin:0 7px}
+.ts-ph{display:inline-flex;align-items:center;gap:7px;color:#fff;font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ts-ph svg{width:13px;height:13px;fill:var(--gold)}
+.ts-ph:hover{color:var(--gold)}
+@media(max-width:560px){.topstrip .wrap{justify-content:center}.ts-msg{display:none}}
 /* nav */
 nav.main{position:sticky;top:0;z-index:900;background:#fff;border-bottom:1px solid var(--line)}
 nav.main .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
@@ -267,6 +271,7 @@ footer .member-f img{height:30px;width:auto}
 .step h3,.step h4{font-size:17px;font-weight:700;margin-bottom:4px}
 .step p{color:var(--ink-2);font-size:15px}
 .steps .video{border:none}
+.steps-vid{align-self:start;position:sticky;top:110px}
 /* partner video */
 .partner{background:var(--ivory)}
 .partner .wrap{max-width:980px}
@@ -480,6 +485,83 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   .card{position:relative;opacity:1;transform:none;margin:28px 0}
   .rail,.rail-l{display:none}
 }
+
+/* ===== ROUND 2 (2026-12-17): lead-vs-appointment, timeline, guarantee card ===== */
+.lva{grid-template-columns:.9fr 1.1fr!important;gap:36px}
+.lva-vis{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:start;background:#fff;border-radius:14px;padding:22px 18px;box-shadow:0 20px 40px -24px rgba(0,0,0,.3)}
+.lva-col{display:grid;gap:10px;justify-items:center;text-align:center}
+.lva-k{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.lva-k.gold{color:var(--gold-dark)}
+.lva-vs{align-self:center;font-family:Poppins;font-weight:800;color:var(--ink-3);font-size:14px}
+.lva-cap{font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.lcard{width:100%;border:1px dashed var(--pebble);border-radius:10px;padding:12px;display:grid;gap:6px;justify-items:start}
+.lcard .lc-l,.lcard .lc-s{height:8px;border-radius:4px;background:var(--pebble)}
+.lcard .lc-l{width:70%}.lcard .lc-s{width:45%}
+.lcard small{font-size:11px;color:var(--ink-3)}
+.fan{position:relative;width:100%;height:34px}
+.fan .fl{position:absolute;top:0;left:50%;width:2px;height:38px;background:#d9534f;transform-origin:top center;opacity:0;transition:opacity .3s}
+.fan .fl:nth-child(1){transform:rotate(52deg)}.fan .fl:nth-child(2){transform:rotate(18deg)}.fan .fl:nth-child(3){transform:rotate(-18deg)}.fan .fl:nth-child(4){transform:rotate(-52deg)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;width:100%}
+.chips span{font-size:10.5px;font-weight:700;padding:5px 0;border-radius:6px;background:var(--ivory);color:var(--ink-3);opacity:.35;transition:opacity .3s,background .3s,color .3s}
+.lva.on .fan .fl,.lva.on .chips span{opacity:1}
+.lva.on .chips span{background:#fbe9e7;color:#b23a34}
+.lva.on .fan .fl:nth-child(2),.lva.on .chips span:nth-child(2){transition-delay:.25s}
+.lva.on .fan .fl:nth-child(3),.lva.on .chips span:nth-child(3){transition-delay:.5s}
+.lva.on .fan .fl:nth-child(4),.lva.on .chips span:nth-child(4){transition-delay:.75s}
+.acard{width:100%;border:1.5px solid var(--gold);border-radius:10px;padding:10px 12px;text-align:left;background:var(--gold-tint)}
+.acard .ar{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;padding:3px 0;border-bottom:1px solid rgba(171,128,50,.15);opacity:.25;transition:opacity .35s}
+.acard .ar span{color:var(--ink-3)}
+.acard .ar b{color:var(--charcoal)}
+.acard .ar b::after{content:" ✓";color:var(--gold-dark)}
+.acard .when{font-size:11.5px;font-weight:800;color:var(--gold-dark);padding-top:6px;opacity:.25;transition:opacity .35s}
+.lva.on .acard .ar,.lva.on .acard .when{opacity:1}
+.lva.on .acard .ar:nth-child(2){transition-delay:.3s}.lva.on .acard .ar:nth-child(3){transition-delay:.6s}.lva.on .acard .ar:nth-child(4){transition-delay:.9s}.lva.on .acard .when{transition-delay:1.2s}
+.mcal{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;width:100%}
+.mcal span{height:22px;border-radius:4px;background:var(--ivory);font-size:9.5px;font-weight:800;display:grid;place-items:center;color:transparent;transition:background .4s 1.5s,color .4s 1.5s,transform .4s 1.5s}
+.lva.on .mcal .hit{background:var(--gold);color:var(--charcoal);transform:scale(1.12)}
+
+.tl{position:relative;list-style:none;margin:0 0 26px;padding:0 0 0 0}
+.tl::before,.tl-fill{content:"";position:absolute;left:18px;top:10px;bottom:10px;width:2px;background:var(--pebble)}
+.tl-fill{background:var(--gold);bottom:auto;height:var(--tl,0px);transition:height .15s linear}
+.tl li{position:relative;display:grid;grid-template-columns:38px 1fr;gap:16px;margin-bottom:22px}
+.tl-n{position:relative;z-index:1;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid var(--pebble);color:var(--ink-3);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;transition:background .3s,border-color .3s,color .3s}
+.tl-n svg{width:16px;height:16px;fill:currentColor}
+.tl li.lit .tl-n{background:var(--gold);border-color:var(--gold);color:var(--charcoal)}
+.tl-when{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-dark);background:var(--gold-tint);padding:3px 8px;border-radius:999px;margin-bottom:6px}
+.tl h3{font-size:17px;font-weight:700;margin-bottom:4px}
+.tl p{color:var(--ink-2);font-size:15px}
+.tl-loop{margin-bottom:0!important}
+.tl-loop>div{border:1px dashed var(--gold);border-radius:12px;padding:12px 14px;background:#fffdf8}
+
+.guarantee .wrap{grid-template-columns:1.05fr .95fr}
+.gside{display:grid;gap:18px}
+.gdoc{background:var(--ivory);color:var(--charcoal);border-radius:6px;padding:22px 24px 20px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);transform:rotate(-1.2deg);position:relative;background-image:repeating-linear-gradient(transparent 0 27px,rgba(20,20,20,.035) 27px 28px)}
+.gdoc-h{display:flex;justify-content:space-between;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;border-bottom:2px solid var(--charcoal);padding-bottom:8px;margin-bottom:14px}
+.gdoc-h span:last-child{color:var(--gold-dark)}
+.gring{position:relative;width:168px;height:168px;margin:0 auto 10px}
+.gring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gring circle{fill:none;stroke-width:9}
+.gring .trk{stroke:var(--pebble)}
+.gring .bar{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:326.7;stroke-dashoffset:0}
+.gring-c{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1.1}
+.gring-c b{font-family:Poppins;font-size:40px;font-weight:800;font-variant-numeric:tabular-nums}
+.gring-c span{font-size:10px;max-width:96px;margin:0 auto;font-weight:700;color:var(--ink-2)}
+.gring-c em{font-style:normal;font-size:10.5px;color:var(--gold-dark);font-weight:800}
+.gdoc-or{text-align:center;font-weight:800;font-size:14px;color:var(--charcoal)!important;margin:4px 0 10px}
+.gstamps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gstamps li{border:2px solid var(--charcoal);border-radius:8px;padding:10px 6px;text-align:center;font-family:Poppins;font-weight:800;font-size:13.5px;line-height:1.2;display:grid;gap:4px;justify-items:center}
+.gstamps li b{width:22px;height:22px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font-size:12px}
+.gstamps li small{font-family:Inter;font-weight:600;font-size:11px;color:var(--ink-2)}
+.gsign{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding-top:12px;border-top:1px solid var(--pebble);font-size:12px;font-weight:700;color:var(--ink-2)}
+.seal{font-style:normal;width:62px;height:62px;border-radius:50%;border:2px dashed var(--gold-dark);color:var(--gold-dark);display:grid;place-items:center;text-align:center;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.15;transform:rotate(-12deg)}
+.js-anim .gdoc .bar{stroke-dashoffset:326.7;transition:stroke-dashoffset 1.2s cubic-bezier(.2,.7,.2,1)}
+.js-anim .gdoc.on .bar{stroke-dashoffset:0}
+.js-anim .gdoc .gstamps li,.js-anim .gdoc .seal{opacity:0;transform:scale(1.5) rotate(-4deg);transition:opacity .25s,transform .35s cubic-bezier(.3,1.6,.5,1)}
+.js-anim .gdoc.on .gstamps li{opacity:1;transform:none}
+.js-anim .gdoc.on .gstamps li:nth-child(1){transition-delay:1.2s}.js-anim .gdoc.on .gstamps li:nth-child(2){transition-delay:1.45s}.js-anim .gdoc.on .gstamps li:nth-child(3){transition-delay:1.7s}
+.js-anim .gdoc.on .seal{opacity:1;transform:rotate(-12deg);transition-delay:2.1s}
+@media(max-width:960px){.lva{grid-template-columns:1fr!important}.gdoc{transform:none}}
+@media(max-width:520px){.lva-vis{grid-template-columns:1fr;padding:18px 14px}.lva-vs{justify-self:center}.gstamps li{font-size:12px}}
 </style>
 <script src="https://apply.morejobcalls.com/journey.js" defer></script>
 <script src="/assets/survey.js" defer></script>
@@ -487,8 +569,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 <body>
 
 <div class="topstrip"><div class="wrap">
-  <span><b>Deck &amp; outdoor living contractors:</b> 100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100.</span>
-  <span>Exclusive appointments · Done-for-you · No long-term contracts</span>
+  <span class="ts-msg"><b>Exclusive Sales Appointments</b><i>|</i>Get More <b>Jobs</b></span>
+  <a class="ts-ph" href="tel:+15012632597" aria-label="Call (501) 263-2597"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>(501) 263-2597</a>
 </div></div>
 
 <nav class="main"><div class="wrap">
@@ -563,7 +645,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 <section class="pillars"><div class="wrap">
   <div class="pillar rose">
     <h3>💯 A guarantee with a number on it</h3>
-    <p>Most agencies guarantee "results." We guarantee <b>100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100</b>, in writing. If the system misses, <b>you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100.</b> All three, stacked. It's in the contract before you pay a dollar.</p>
+    <p>Most agencies guarantee "results." We guarantee <b>100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100</b>, in writing. All three, stacked. It's in the contract before you pay a dollar.</p>
     <a class="more" href="#guarantee">How the guarantee works →</a>
     <img width="960" height="540" src="/assets/thumbs/TvFv_EIM-MI.webp" alt="Billy S.: $300,000+ in deck jobs in 17 days" loading="lazy">
   </div>
@@ -573,28 +655,52 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <a class="more" href="#trades">Trades we serve →</a>
     <img width="960" height="540" src="/assets/thumbs/ZT8C3xoQSLc.webp" alt="Mike B.: from 3 appointments a week to 11 a day" loading="lazy">
   </div>
-  <div class="pillar moss">
+  <div class="pillar moss lva" id="lva">
     <div class="txt">
       <h3>🤝 Exclusive appointments, not leads</h3>
       <p>A lead is a name and a phone number that four other contractors also paid for. An appointment is a qualified homeowner, a date, a time, and an address. <b>Every appointment we book is exclusive to your business.</b> Text and email follow-up runs in the background so people actually show up, and the AI setter books them while you're on a jobsite.</p>
       <a class="more" href="#how">How the system works →</a>
     </div>
-    <img width="960" height="540" src="/assets/thumbs/YJQxX5ZQ3aI.webp" alt="Justin W.: from $400 to $30 per appointment in 14 days" loading="lazy">
+    <div class="lva-vis" aria-hidden="true">
+      <div class="lva-col">
+        <span class="lva-k">A lead</span>
+        <div class="lcard"><span class="lc-l"></span><span class="lc-s"></span><small>Name + phone number</small></div>
+        <div class="fan"><span class="fl"></span><span class="fl"></span><span class="fl"></span><span class="fl"></span></div>
+        <div class="chips"><span>You</span><span>Rival</span><span>Rival</span><span>Rival</span></div>
+        <span class="lva-cap">Sold to four contractors</span>
+      </div>
+      <div class="lva-vs">vs</div>
+      <div class="lva-col">
+        <span class="lva-k gold">An appointment</span>
+        <div class="acard">
+          <div class="ar"><span>Project type</span><b>Composite deck</b></div>
+          <div class="ar"><span>Budget</span><b>In your range</b></div>
+          <div class="ar"><span>Timing</span><b>This season</b></div>
+          <div class="ar"><span>Decision-maker</span><b>On site</b></div>
+          <div class="when">Thu · 4:30 PM · at the property</div>
+        </div>
+        <div class="mcal"><span></span><span></span><span></span><span class="hit">You</span><span></span><span></span><span></span></div>
+        <span class="lva-cap">Exclusive to you</span>
+      </div>
+    </div>
   </div>
 </div></section>
 
 <!-- STEPS -->
 <section class="steps" id="how"><div class="wrap">
-  <div class="video" data-vid="03CDvt0xR5Y">
+  <div class="steps-vid"><div class="video" data-vid="03CDvt0xR5Y">
     <img width="960" height="540" src="/assets/thumbs/03CDvt0xR5Y.webp" alt="Derek L., Tennessee deck builder: $46,000 in deck jobs in 30 days" loading="lazy">
-    <div class="play" role="button" aria-label="Play video"><span></span></div></div><p class="vcap">Derek L.: $46,000 in deck jobs in 30 days on $1,295 of ad spend</p>
+    <div class="play" role="button" aria-label="Play video"><span></span></div></div><p class="vcap">Derek L.: $46,000 in deck jobs in 30 days on $1,295 of ad spend</p></div>
   <div>
     <span class="eyebrow">How it works</span>
     <h2>Fill your calendar with our <span class="gold">proven approach</span></h2>
     <p class="intro">Installed in 100+ contractor accounts since 2024. Same system every time; the only thing that changes is your market and your ticket size.</p>
-    <div class="step"><div class="num">01</div><div><h3>Book a strategy call</h3><p>45 minutes. We look at your market, your competitors' ads, and your capacity, and tell you honestly whether it's a strong market for us. If it's not, we'll say so.</p></div></div>
-    <div class="step"><div class="num">02</div><div><h3>We build your More Jobs System</h3><p>Ads, landing page, seven-step application, booking calendar, follow-up automations, and your CRM. Built inside your own accounts in 3 to 7 days. You own all of it from day one.</p></div></div>
-    <div class="step"><div class="num">03</div><div><h3>Appointments come in. You close them.</h3><p>First appointments typically land within 72 hours of launch. Ongoing, clients run 30 to 100+ exclusive appointments a month depending on capacity. Every month we trace closed jobs back to the ad that produced them and make more of that.</p></div></div>
+    <ol class="tl" id="tl"><span class="tl-fill" id="tlFill"></span>
+      <li><span class="tl-n">01</span><div><span class="tl-when">Day 0</span><h3>Book a strategy call</h3><p>45 minutes. We look at your market, your competitors' ads, and your capacity, and tell you honestly whether it's a strong market for us. If it's not, we'll say so.</p></div></li>
+      <li><span class="tl-n">02</span><div><span class="tl-when">Days 3 to 7</span><h3>We build your More Jobs System</h3><p>Ads, landing page, seven-step application, booking calendar, follow-up automations, and your CRM. Built inside your own accounts in 3 to 7 days. You own all of it from day one.</p></div></li>
+      <li><span class="tl-n">03</span><div><span class="tl-when">Within 72 hours of launch</span><h3>Appointments come in. You close them.</h3><p>First appointments typically land within 72 hours of launch. Ongoing, clients run 30 to 100+ exclusive appointments a month depending on capacity.</p></div></li>
+      <li class="tl-loop"><span class="tl-n"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg></span><div><span class="tl-when">Every month, on repeat</span><h3>Closed job → the ad that produced it</h3><p>Every month we trace closed jobs back to the ad that produced them and make more of that.</p></div></li>
+    </ol>
     <a href="#" class="btn btn-gold" onclick="openSurveyModal(event)">Get More Job Calls</a>
   </div>
 </div></section>
@@ -769,6 +875,15 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <p>We're the only company we know of that stacks all three, which is why we only make this offer to good-fit partners, and why there's an application and a strategy call first. If you close two out of every ten of those appointments, that's twenty jobs in a hundred days. The guarantee is on the appointments; the math on the jobs is yours.</p>
     <p class="fine">Full terms on the <a href="/terms/">terms page</a>. The refund covers our fees. Ad budget is not included. Guarantee conditions include a sustained ad budget, capacity to run 3 to 5 appointments a day, and following the lead-handling rules we set up together.</p>
   </div>
+  <div class="gside">
+  <div class="gdoc" id="gdoc">
+    <div class="gdoc-h"><span>The 100-Day Guarantee</span><span>In writing</span></div>
+    <div class="gring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="bar" id="gBar"/></svg>
+      <div class="gring-c"><b id="gCount">100</b><span>exclusive appointments</span><em>in 100 days</em></div></div>
+    <p class="gdoc-or">Miss it, and you get paid three ways:</p>
+    <ol class="gstamps"><li><b>1</b>A 100% refund<small>of our fees</small></li><li><b>2</b>A $2,000 check<small>from us</small></li><li><b>3</b>Free work<small>until we hit 100</small></li></ol>
+    <div class="gsign"><span>In the contract before you pay a dollar</span><i class="seal">All 3<br>stacked</i></div>
+  </div>
   <div class="gcard"><ul>
     <li>You own your ad account, leads, and customer data from day one. The CRM, funnels, and creative are our proprietary system, yours to use while we work together.</li>
     <li>100-day sprint. No 12-month handcuff. Continuing past the sprint is your call, based on results.</li>
@@ -776,6 +891,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <li>Operator-led. The person on your strategy call runs your account.</li>
     <li>Reference roster: talk to a builder who was in your seat before you decide.</li>
   </ul></div>
+  </div>
 </div></section>
 
 <!-- FAQ -->
@@ -1122,6 +1238,23 @@ addEventListener('resize',()=>{layout();});
 addEventListener('scroll',onScroll,{passive:true});
 layout();
 if(RM){active=7;sync();cards.forEach(c=>c.classList.add('on'));} else {cards[0].classList.add('on');onScroll();}
+})();
+</script>
+<script>
+(()=>{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lva=document.getElementById('lva'), gdoc=document.getElementById('gdoc'), gc=document.getElementById('gCount');
+if(!RM){ document.documentElement.classList.add('js-anim'); if(gc) gc.textContent='0'; }
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(!e.isIntersecting) return; const t=e.target; t.classList.add('on'); io.unobserve(t);
+  if(t===gdoc && !RM){ const t0=performance.now(); (function tick(n){ const k=Math.min(1,(n-t0)/1200), v=Math.round(100*(1-Math.pow(1-k,3))); gc.textContent=v; if(k<1) requestAnimationFrame(tick); })(t0); gc.textContent='0'; }
+}),{threshold:.35});
+if(RM){ lva&&lva.classList.add('on'); gdoc&&gdoc.classList.add('on'); }
+else { lva&&io.observe(lva); gdoc&&io.observe(gdoc); }
+const tl=document.getElementById('tl'), fill=document.getElementById('tlFill'), items=tl?[...tl.querySelectorAll('li')]:[];
+function tlScroll(){ if(!tl) return; const r=tl.getBoundingClientRect(), mark=innerHeight*0.62;
+  const h=Math.max(0,Math.min(r.height-20, mark-r.top-10)); fill.style.setProperty('--tl', (RM? r.height-20 : h)+'px');
+  items.forEach(li=>{ const n=li.querySelector('.tl-n').getBoundingClientRect(); li.classList.toggle('lit', RM || n.top+19<=r.top+10+h+1); }); }
+addEventListener('scroll',tlScroll,{passive:true}); addEventListener('resize',tlScroll); tlScroll();
 })();
 </script>
 </body>
