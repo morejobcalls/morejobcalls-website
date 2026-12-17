@@ -7,7 +7,7 @@ os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 files = sorted(set(
     glob.glob("trades/*/index.html") + ["trades/index.html"]
-    + glob.glob("learn/*/index.html") + ["learn/index.html", "about/index.html", "index.html", "wins.html", "results/index.html", "authors/spencer-wright/index.html", "playbook/index.html"]
+    + glob.glob("learn/*/index.html") + ["learn/index.html", "about/index.html", "index.html", "wins.html", "results/index.html", "authors/spencer-wright/index.html"]
 ))
 # Superseded guarantee wording. Canonical since 2026-09-21 = triple risk reversal:
 # fee refund + $2,000 + free work until 100 (ToS 3.2). The flat-$10K check version is retired.
