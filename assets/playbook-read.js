@@ -54,6 +54,15 @@
     if (ch2) setTimeout(function () { ch2.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 150);
   });
 
+  // Print / save as PDF (buttons only show once unlocked).
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-print]') : null;
+    if (!b) return;
+    e.preventDefault();
+    track('PlaybookPrint', { where: b.getAttribute('data-print') });
+    window.print();
+  });
+
   // Which chapters get read (fires once per chapter per visit).
   if ('IntersectionObserver' in window) {
     var seen = {};
