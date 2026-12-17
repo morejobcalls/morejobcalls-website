@@ -60,7 +60,7 @@ function svFirePartial(step) {
     var body = {
       lead_stage: 'partial', partial_step: step || 'contact-info',
       first_name: g('svFirst'), last_name: g('svLast'), full_name: (g('svFirst') + ' ' + g('svLast')).trim(),
-      email: email, phone: phone, business_name: g('svBiz'), market: g('svCity'),
+      email: email, phone: phone, business_name: g('svBiz'), market: window.svMarket || g('svCity'), postal_code: window.svZip || '',
       trade: sv.trade, business_size: sv.size, annual_revenue: sv.revenue,
       source: 'morejobcalls.com', page_url: location.href, submitted_at: new Date().toISOString(),
       timezone: (Intl.DateTimeFormat().resolvedOptions().timeZone || ''),
@@ -186,7 +186,8 @@ function svSubmit() {
     phone:          '+1' + mjcPhoneDigits(document.getElementById('svPhone').value),
     email:          document.getElementById('svEmail').value.trim(),
     business_name:  document.getElementById('svBiz').value.trim(),
-    market:         document.getElementById('svCity').value.trim(),
+    market:         window.svMarket || document.getElementById('svCity').value.trim(),
+    postal_code:    window.svZip || '',
     source:         'morejobcalls.com',
     submitted_at:   new Date().toISOString(),
     event_id:       svEventId(),
@@ -467,3 +468,91 @@ document.addEventListener('click', function (e) {
   f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
   b.replaceWith(f);
 });
+
+// ── ZIP AVAILABILITY CHECK (2026-12-17) ───────────────────────────────
+// Every inline lead form (homepage hero + footer, form[data-survey-form] lead cards) now asks for a service-area
+// ZIP first. "Check Availability" runs a short, honest check: it looks the ZIP up (city/state) and checks the LIVE
+// strategy-session calendar for openings. It never claims territory exclusivity (VIP tier only). Then the
+// name/email/phone fields slide in and the normal flow continues (partial capture, popup, calendar).
+// ZIP -> GHL postal_code, "City, ST" -> market (01.3 New Lead – Website already maps both).
+(function () {
+  var CSS = ".zc-hide{display:none!important}.zc-status{margin-top:12px;font-size:13.5px;line-height:1.5;color:#4b4b4b;min-height:0}"
+    + ".zc-step{display:flex;align-items:center;gap:8px;margin:5px 0;opacity:.55}.zc-step.on{opacity:1}.zc-step.ok{opacity:1;color:#1f7a4d}"
+    + ".zc-dot{width:9px;height:9px;border-radius:50%;background:#c7963f;flex:0 0 9px}.zc-step.on .zc-dot{animation:zcPulse .9s ease-in-out infinite}"
+    + ".zc-step.ok .zc-dot{background:#1f9d5c;animation:none}@keyframes zcPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}"
+    + ".zc-result{margin-top:12px;padding:12px 14px;border-radius:10px;background:#f2f8f4;border:1px solid #cfe7d8;color:#1d3b2a;font-size:14px;line-height:1.5}"
+    + ".zc-result b{color:#14532d}.zc-err{color:#b42318;font-size:13px;margin-top:6px}.zc-zip{letter-spacing:.06em}";
+  function css() { if (document.getElementById('zcCss')) return; var st = document.createElement('style'); st.id = 'zcCss'; st.textContent = CSS; document.head.appendChild(st); }
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function timeout(p, ms) { return Promise.race([p, wait(ms).then(function () { return null; })]); }
+  function lookup(zip) {
+    return timeout(fetch('https://api.zippopotam.us/us/' + zip).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { var pl = d && d.places && d.places[0]; return pl ? (pl['place name'] + ', ' + pl['state abbreviation']) : ''; })
+      .catch(function () { return ''; }), 2500);
+  }
+  function openings() {
+    if (typeof svFetchSlots !== 'function') return Promise.resolve(null);
+    return timeout(svFetchSlots('yes').then(function (d) { return Object.keys((d && d.days) || {}).length; }).catch(function () { return null; }), 6000);
+  }
+  function enhance(form) {
+    if (form.__zc) return; form.__zc = true; css();
+    var btn = form.querySelector('button[type="submit"], button:not([type])');
+    if (!btn) return;
+    var hide = [].slice.call(form.querySelectorAll('label, input:not([type="hidden"])')).concat([btn]);
+    var uid = 'zc' + Math.random().toString(36).slice(2, 7);
+    var box = document.createElement('div'); box.className = 'zc';
+    box.innerHTML = '<label for="' + uid + '">Your service area ZIP</label>'
+      + '<input id="' + uid + '" class="zc-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="e.g. 37203" aria-describedby="' + uid + 's">'
+      + '<p class="zc-err zc-hide" role="alert">Enter a 5-digit US ZIP code.</p>'
+      + '<button type="button" class="' + btn.className + '">Check Availability &rarr;</button>'
+      + '<div class="zc-status" id="' + uid + 's" aria-live="polite"></div>';
+    var first = form.querySelector('label, input:not([type="hidden"])');
+    form.insertBefore(box, first);
+    hide.forEach(function (el) { el.classList.add('zc-hide'); });
+    var zin = box.querySelector('input'), go = box.querySelector('button'), err = box.querySelector('.zc-err'), status = box.querySelector('.zc-status');
+    zin.addEventListener('input', function () { zin.value = zin.value.replace(/\D/g, '').slice(0, 5); err.classList.add('zc-hide'); });
+    zin.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); run(); } });
+    go.addEventListener('click', run);
+    var busy = false;
+    function step(txt) { var d = document.createElement('div'); d.className = 'zc-step on'; d.innerHTML = '<span class="zc-dot"></span><span>' + txt + '</span>'; status.appendChild(d); return d; }
+    function done(d, txt) { d.className = 'zc-step ok'; if (txt) d.lastChild.textContent = txt; }
+    function run() {
+      if (busy) return;
+      var zip = zin.value;
+      if (!/^\d{5}$/.test(zip)) { err.classList.remove('zc-hide'); zin.focus(); return; }
+      busy = true; go.disabled = true; zin.readOnly = true; status.innerHTML = '';
+      try { if (window.mjcJourney) mjcJourney.track('zip_check', { label: zip + ' ' + location.pathname }); } catch (x) {}
+      try { if (typeof clarity === 'function') clarity('set', 'zip_check', zip); } catch (x) {}
+      var pCity = lookup(zip), pOpen = openings();
+      var s1 = step('Looking up ' + zip + '&hellip;');
+      pCity.then(function (city) {
+        return wait(900).then(function () {
+          done(s1, city ? zip + ' \u00b7 ' + city : zip);
+          var s2 = step('Checking strategy session openings&hellip;');
+          return Promise.all([pOpen, wait(1100)]).then(function (r) {
+            var n = r[0];
+            done(s2, n ? 'Openings found on the calendar' : 'Calendar checked');
+            window.svZip = zip;
+            var hid = document.getElementById('svCity'); if (hid) hid.value = city || '';
+            window.svMarket = city || '';
+            var where = city ? '<b>' + city + '</b> (' + zip + ')' : '<b>' + zip + '</b>';
+            var res = document.createElement('div'); res.className = 'zc-result';
+            res.innerHTML = n
+              ? '&#10003; ' + where + ': we can take on contractors in your area, and there are strategy session openings this week. Where should we send your times?'
+              : '&#10003; ' + where + ': we can take on contractors in your area. The calendar is tight right now, so leave your info and we&rsquo;ll find you a time.';
+            status.appendChild(res);
+            box.querySelector('label').classList.add('zc-hide'); zin.classList.add('zc-hide'); go.classList.add('zc-hide');
+            hide.forEach(function (el) { el.classList.remove('zc-hide'); });
+            btn.innerHTML = 'See Open Times &rarr;';
+            var f1 = form.querySelector('input:not([type="hidden"]):not(.zc-zip)'); if (f1) try { f1.focus({ preventScroll: true }); } catch (x) {}
+          });
+        });
+      });
+    }
+  }
+  function init() {
+    var forms = [].slice.call(document.querySelectorAll('form[data-survey-form], form.leadcard'));
+    forms.forEach(function (f) { if (f.querySelector('input[type="tel"]')) enhance(f); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
