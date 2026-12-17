@@ -87,7 +87,7 @@ var TRADES = [
   {icon:'🏊',lbl:'Pools'},
   {icon:'🚧',lbl:'Fencing'},
   {icon:'🌤️',lbl:'Louvered Pergolas'},
-  {icon:'🌳',lbl:'Other Outdoor Living'},
+  {icon:'🌳',lbl:'Other'}, // 2026-12-17: was 'Other Outdoor Living'; GHL Trade (MJC) radio now has an 'Other' option
 ];
 var SIZES = [
   {val:'Solo operator',hint:'Just me running the show'},
