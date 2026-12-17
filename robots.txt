@@ -145,7 +145,7 @@ Disallow: /node_modules/
 Disallow: /scripts/
 Disallow: /.github/
 
-# ── Search engine crawlers (power Bing/Copilot, Google AI Overviews, Apple, DuckDuckGo answers) ──
+# ── DuckDuckGo AI answers ──
 User-agent: DuckAssistBot
 Allow: /
 Disallow: /index-v1-backup.html
