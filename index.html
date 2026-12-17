@@ -264,18 +264,6 @@ footer .member-f img{height:30px;width:auto}
 .partner .wrap{max-width:980px}
 .partner h2{margin-bottom:28px}
 /* system */
-.system .wrap{max-width:1000px}
-.system .lede{margin-bottom:12px}
-.srow{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
-.srow:first-of-type{border-top:none}
-.srow .tag{display:inline-block;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;border:1px solid var(--pebble);background:#fff;margin-bottom:14px}
-.srow h3{font-size:30px;margin-bottom:10px}
-.srow p{color:var(--ink-2)}
-.srow .vis{background:var(--ivory);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;gap:10px}
-.srow .vis .k{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
-.srow .vis .v{font-family:Poppins,sans-serif;font-weight:800;font-size:26px;line-height:1.1}
-.srow .vis .s{font-size:13px;color:var(--ink-2)}
-.srow .vis ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink-2)}
 /* trades */
 .trades{background:var(--ivory)}
 .tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
@@ -370,7 +358,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   .stats .wrap{grid-template-columns:1fr 1fr;row-gap:24px}
   .stats div:nth-child(3){border-left:none}
   .pillars .wrap{grid-template-columns:1fr} .pillar.moss{grid-template-columns:1fr}
-  .srow{grid-template-columns:1fr}
   .tgrid,.rgrid{grid-template-columns:1fr 1fr}
   .qgrid{grid-template-columns:1fr 1fr}
   .receipts{columns:2}
@@ -400,6 +387,66 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 @media(max-width:400px){ .sv-slots { grid-template-columns:repeat(2,1fr); } }
 
 .answer-box{padding:28px 0 0}.answer-box p{max-width:760px;margin:0 auto;text-align:center;font-size:17px;line-height:1.6;color:var(--ink-2,#333)}
+/* ===== SYSTEM ===== */
+.system{--nav:78px;padding:96px 0 0}
+.engine{position:relative;height:900vh}
+.stick{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;max-width:1120px;margin:0 auto;padding:24px}
+.stage{position:relative;height:100%;max-height:760px;border-radius:20px;background:radial-gradient(120% 80% at 50% 0%,#232019 0%,#141414 60%);overflow:hidden;box-shadow:0 30px 80px rgba(20,20,20,.25)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.lab{position:absolute;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.32);transition:color .4s;pointer-events:none;white-space:nowrap}
+.lab.on{color:var(--gold)}
+.dash{position:absolute;right:14px;bottom:14px;width:172px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:10px 12px;font-size:11px;color:rgba(255,255,255,.75);opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.dash.on{opacity:1;transform:none}
+.dash b{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.dash .row{display:flex;justify-content:space-between;gap:8px;padding:2px 0;border-top:1px solid rgba(255,255,255,.05);font-variant-numeric:tabular-nums}
+.dash .row:first-of-type{border-top:none}
+.dash .row i{font-style:normal;color:rgba(255,255,255,.45)}
+.dash .row.won i{color:var(--gold)}
+.op{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border-radius:999px;background:rgba(199,150,63,.12);border:1px solid rgba(199,150,63,.35);color:#f3e6cc;font-size:11.5px;font-weight:600;opacity:0;transition:opacity .5s}
+.op.on{opacity:1}
+.op .av{width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--charcoal);display:grid;place-items:center;font-weight:800;font-size:11px}
+.op .ping{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.meter{position:absolute;left:14px;bottom:14px;font-size:11px;color:rgba(255,255,255,.6);line-height:1.5}
+.meter .bar{display:flex;width:150px;height:8px;border-radius:8px;overflow:hidden;background:rgba(150,144,134,.55);margin:6px 0 4px}
+.meter .bar i{display:block;background:var(--gold);transition:width .6s}
+.meter .leg{display:flex;justify-content:space-between;width:150px;font-size:10px}
+.meter .leg span:first-child{color:var(--gold)}
+.illus{position:absolute;right:14px;top:14px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.25)}
+
+/* right column: cards */
+.cards{position:relative;height:100%;max-height:760px}
+.card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(24px);transition:opacity .45s,transform .45s;pointer-events:none}
+.card.on{opacity:1;transform:none;pointer-events:auto}
+.card .k{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+.card .tag{align-self:flex-start;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;border:1px solid var(--pebble);margin-bottom:14px}
+.card h3{font-size:clamp(26px,2.6vw,34px);font-weight:800;margin-bottom:12px}
+.card p{color:var(--ink-2)}
+.card .proof{margin-top:18px;padding:14px 16px;border-left:3px solid var(--gold);background:var(--gold-tint);border-radius:0 10px 10px 0;font-size:14px;color:var(--ink)}
+.card .proof b{font-family:Poppins;font-size:18px;display:block}
+.card.finale h3{font-size:clamp(30px,3vw,42px)}
+.rail{position:absolute;left:0;right:0;bottom:0;display:flex;gap:6px}
+.rail span{flex:1;height:3px;border-radius:3px;background:var(--pebble);position:relative;overflow:hidden}
+.rail span::after{content:"";position:absolute;inset:0;background:var(--gold);transform:scaleX(var(--f,0));transform-origin:left}
+.rail-l{position:absolute;left:0;right:0;bottom:10px;display:flex;gap:6px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.rail-l span{flex:1;text-align:center;transition:color .3s}
+.rail-l span.on{color:var(--gold-dark)}
+
+@media(max-width:860px){
+  .stick{grid-template-columns:1fr;grid-template-rows:56% 44%;gap:12px;padding:12px 16px}
+  .stage{max-height:none}
+  .dash,.lab.side,.illus,.meter{display:none}
+  .card h3{font-size:24px}.card p{font-size:14.5px}.card .proof{display:none}
+  .rail-l{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .engine{height:auto}
+  .stick{position:relative;height:auto;grid-template-columns:1fr}
+  .stage{height:560px}
+  .cards{max-height:none;height:auto}
+  .card{position:relative;opacity:1;transform:none;margin:28px 0}
+  .rail,.rail-l{display:none}
+}
 </style>
 <script src="https://apply.morejobcalls.com/journey.js" defer></script>
 <script src="/assets/survey.js" defer></script>
@@ -518,28 +565,81 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <div class="play" role="button" aria-label="Play video: 15 contractors, their real numbers"><span></span></div></div><p class="vcap">Down to one job left? 15 contractors on recorded calls. No actors, no scripts. (7 min)</p>
 </div></section>
 
-<!-- SYSTEM -->
-<section class="system"><div class="wrap">
-  <div class="center"><span class="eyebrow">What you're actually paying for</span><h2>The More Jobs System</h2>
-  <p class="lede" style="margin-top:12px">Everything required to get you appointments. The ads, the page, the application, the follow-up, the calendar, the dashboard. We build all of it inside your accounts, then we run it.</p></div>
+<!-- SYSTEM (scroll loop, 2026-12-17) -->
+<section class="system">
+  <div class="wrap center"><span class="eyebrow">What you're actually paying for</span><h2>The More Jobs System</h2>
+  <p class="lede">Everything required to get you appointments. The ads, the page, the application, the follow-up, the calendar, the dashboard. We build all of it inside your accounts, then we run it. Scroll to watch it work.</p></div>
 
-  <div class="srow">
-    <div class="vis"><span class="k">Component 1 &amp; 2</span><span class="v">10 hooks × 3 bodies × 3 CTAs</span><span class="s">One two-hour shoot every 2 to 4 weeks becomes 90 pieces of ad creative. We write it, you record it, we edit and test it.</span></div>
-    <div><span class="tag">Targeting + Creative</span><h3>Ads built for your best jobs</h3><p>We interview you to understand exactly who you want to attract, and exactly who you want to repel. Targeting gets tuned to your best zip codes, your best project types, and the job values you actually want. Then the creative engine keeps fresh video in front of them.</p></div>
+  <div class="engine" id="engine">
+    <div class="stick">
+      <div class="stage" id="stage">
+        <canvas id="cv"></canvas>
+        <div class="lab" data-s="2" id="labAds">90 ads</div>
+        <div class="lab" data-s="1" id="labTgt">Your best zips · project types · job values</div>
+        <div class="lab side" data-s="3" id="labApp">7-step application</div>
+        <div class="lab side" data-s="4" id="labFU">Text + email follow-up</div>
+        <div class="lab" data-s="5" id="labCal">Your calendar</div>
+        <div class="lab side" data-s="6" id="labLoop">Closed job → the ad that made it</div>
+        <div class="op" id="op"><span class="av">S</span>Your operator · watching live <span class="ping"></span></div>
+        <div class="meter" id="meter"><span>What lands on your calendar</span><div class="bar"><i id="mQ" style="width:0%"></i></div><div class="leg"><span>Serious buyers</span><span>Junk</span></div></div>
+        <div class="illus">Illustration</div>
+        <div class="dash" id="dash"><b>Booked → source ad</b><div id="dashRows"></div></div>
+      </div>
+
+      <div class="cards" id="cards">
+        <div class="card" data-i="0">
+          <span class="k">Without a system</span>
+          <h3>One tired ad, a form, and whoever fills it out.</h3>
+          <p>That's most agencies. Wrong zip codes, tire-kickers, people who wanted a price and vanished. Watch the calendar fill up with gray. Gray is a wasted evening in someone's driveway.</p>
+        </div>
+        <div class="card" data-i="1">
+          <span class="k">Component 1</span><span class="tag">Strategy + Targeting</span>
+          <h3>Aimed at your best jobs</h3>
+          <p>We interview you to understand exactly who you want to attract, and exactly who you want to repel. Targeting gets tuned to your best zip codes, your best project types, and the job values you actually want.</p>
+        </div>
+        <div class="card" data-i="2">
+          <span class="k">Component 2</span><span class="tag">The Creative Engine</span>
+          <h3>10 hooks × 3 bodies × 3 CTAs</h3>
+          <p>One two-hour shoot every 2 to 4 weeks becomes 90 pieces of ad creative. We write it, you record it, we edit and test it. Fresh video, always in front of the right people.</p>
+          <div class="proof"><b>1 shoot → 90 ads</b>Every 2 to 4 weeks</div>
+        </div>
+        <div class="card" data-i="3">
+          <span class="k">Component 3</span><span class="tag">Application → Booking</span>
+          <h3>The friction is the feature</h3>
+          <p>Project type, budget, timing, decision-maker. Nobody finishes seven steps unless they're serious about a project. Landing page → application → calendar → confirmation.</p>
+        </div>
+        <div class="card" data-i="4">
+          <span class="k">Component 4</span><span class="tag">Follow-up + Capture</span>
+          <h3>Nobody slips through the cracks</h3>
+          <p>If they opt in and stall, text and email work to get them booked. Once they book, the warm-up sequence does the pre-selling, so they feel like they know you before you pull in the driveway. Your team stops chasing ghosts.</p>
+        </div>
+        <div class="card" data-i="5">
+          <span class="k">Component 5</span><span class="tag">Your CRM + Dashboard</span>
+          <h3>Every lead, one place</h3>
+          <p>Every lead lives in one dashboard so you can see where each one stands and which ad it came from. The data is yours, permanently.</p>
+        </div>
+        <div class="card" data-i="6">
+          <span class="k">Component 6</span><span class="tag">The Testing Loop</span>
+          <h3>The part nobody else does</h3>
+          <p>Every month: which jobs closed, what they were worth, which ad they came from. Winners get more budget, losers get cut. We test like a scientist, on a methodology, not a hunch. We optimize for closed revenue, not cheap clicks.</p>
+          <div class="proof">This is the answer to <b>"Why are you more expensive than the last guys?"</b></div>
+        </div>
+        <div class="card" data-i="7">
+          <span class="k">Component 7</span><span class="tag">Who runs it</span>
+          <h3>One throat to choke</h3>
+          <p>The person you talk to on the strategy call is the person running your account. Not a fresh grad with a checklist. Not an outsourced media buyer. When appointments dip, you know exactly who to text, and they already saw it in the dashboard before you did.</p>
+        </div>
+        <div class="card finale" data-i="8">
+          <span class="k">All seven, running together</span>
+          <h3>It's not a funnel.<br><span style="color:var(--gold-dark)">It's a loop.</span></h3>
+          <p>Every closed job tells the ads who to find next. That's why it gets sharper the longer it runs, and why it's nothing like the last agency's lead form.</p>
+        </div>
+        <div class="rail-l" id="railL"><span>Target</span><span>Create</span><span>Qualify</span><span>Follow up</span><span>Track</span><span>Test</span><span>Run</span></div>
+        <div class="rail" id="rail"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+    </div>
   </div>
-  <div class="srow">
-    <div class="vis"><span class="k">Component 3 &amp; 4</span><span class="v">7-step application</span><span class="s">The friction is the feature. Nobody finishes seven steps unless they're serious about a project.</span><ul><li>Landing page → application → calendar → confirmation</li><li>Text + email follow-up for anyone who opts in and doesn't book</li><li>Reminders so they feel like they know you before you pull in the driveway</li></ul></div>
-    <div><span class="tag">Funnel + Follow-up</span><h3>Qualified before it touches your calendar</h3><p>Project type, budget, timing, decision-maker. If they opt in and stall, automations work to get them booked. Once they book, the warm-up sequence does the pre-selling. Your team stops chasing ghosts.</p></div>
-  </div>
-  <div class="srow">
-    <div class="vis"><span class="k">Component 5 &amp; 6</span><span class="v">Closed job → the ad that produced it</span><span class="s">Every month: which jobs closed, what they were worth, which ad they came from. We optimize for closed revenue, not cheap clicks.</span></div>
-    <div><span class="tag">CRM + Testing loop</span><h3>The part nobody else does</h3><p>Every lead lives in one dashboard so you can see where each one stands and which ad it came from. The data is yours, permanently. Then we test like a scientist, on a methodology, not a hunch. This is the answer to "why are you more expensive than the last guys?"</p></div>
-  </div>
-  <div class="srow">
-    <div class="vis"><span class="k">Component 7</span><span class="v">Operator-led, not junior-led</span><span class="s">The person you talk to on the strategy call is the person running your account. You get a direct line, a Basecamp board, and ongoing calls.</span></div>
-    <div><span class="tag">Who runs it</span><h3>One throat to choke</h3><p>Not a fresh grad with a checklist. Not an outsourced media buyer. When appointments dip, you know exactly who to text, and they already saw it in the dashboard before you did.</p></div>
-  </div>
-</div></section>
+</section>
 
 <!-- TRADES -->
 <section class="trades" id="trades"><div class="wrap center">
@@ -718,6 +818,245 @@ navLinks.querySelectorAll('a').forEach(function (a) { a.addEventListener('click'
 // Sticky pill appears after the hero
 var pill = document.getElementById('pill');
 window.addEventListener('scroll', function () { pill.classList.toggle('show', window.scrollY > 700); }, { passive: true });
+</script>
+<script>
+(()=>{
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cv=document.getElementById('cv'), ctx=cv.getContext('2d'), stage=document.getElementById('stage');
+const engine=document.getElementById('engine'), cards=[...document.querySelectorAll('.card')];
+const labs=[...document.querySelectorAll('.lab')], railSpans=[...document.querySelectorAll('#rail span')], railL=[...document.querySelectorAll('#railL span')];
+const dash=document.getElementById('dash'), dashRows=document.getElementById('dashRows'), op=document.getElementById('op'), mQ=document.getElementById('mQ');
+const GOLD='199,150,63', GRAY='150,144,134';
+let W=0,H=0,dpr=1, L={};       // layout
+let active=0;                    // how many components are switched on (0..7)
+let card=0;
+
+/* ---------- layout ---------- */
+function layout(){
+  const r=stage.getBoundingClientRect(); dpr=Math.min(2,devicePixelRatio||1);
+  W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+  const narrow=W<520; const cx=narrow?W*0.5:W*0.42;
+  L={cx, tileY:H*0.09, fTop:H*0.22, neckY:H*0.56, calTop:H*0.68, calBot:H*0.86,
+     topHW:W*(narrow?0.4:0.34), neckHW:W*0.07, calHW:Math.min(W*(narrow?0.3:0.2),150), narrow};
+  // 10 hook groups, each 3x3 (bodies x CTAs)
+  const gw=(W*0.8)/10, s=Math.max(3,Math.min(7,gw/5)), g=s*0.45;
+  L.tiles=[]; const startX=W*0.1;
+  for(let h=0;h<10;h++)for(let b=0;b<3;b++)for(let c=0;c<3;c++){
+    L.tiles.push({h,b,c,x:startX+h*gw+gw/2+(c-1)*(s+g),y:L.tileY+(b-1)*(s+g),s,w:1});
+  }
+  L.gates=[...Array(7)].map((_,i)=>L.fTop+H*0.07+i*((L.neckY-L.fTop-H*0.09)/6));
+  // calendar 7 cols x 3 rows
+  const cw=(L.calHW*2)/7, ch=(L.calBot-L.calTop)/3;
+  L.slots=[]; for(let r=0;r<3;r++)for(let c=0;c<7;c++)L.slots.push({x:cx-L.calHW+c*cw+cw/2,y:L.calTop+r*ch+ch/2,w:cw-6,h:ch-6});
+  placeLabels();
+}
+function hw(y){ // funnel half width at y
+  if(y<L.fTop) return L.topHW;
+  if(y<L.neckY){const t=(y-L.fTop)/(L.neckY-L.fTop); const e=1-Math.pow(1-t,1.6); return L.topHW+(L.neckHW-L.topHW)*e;}
+  return L.neckHW;
+}
+function placeLabels(){
+  const set=(id,x,y,al)=>{const e=document.getElementById(id);e.style.left=x+'px';e.style.top=y+'px';e.style.transform=al||'translate(-50%,-50%)';};
+  set('labAds',W*0.5,L.tileY-24);
+  set('labTgt',L.cx,L.fTop-H*0.045);
+  set('labApp',L.cx+L.topHW*0.55+10,(L.gates[0]+L.gates[6])/2,'translate(0,-50%)');
+  set('labFU',L.cx+L.neckHW+W*0.16,L.neckY+H*0.02,'translate(-50%,-50%)');
+  set('labCal',L.cx,L.calBot+14);
+  L.rx=W*0.04;
+  set('labLoop',L.rx+12,(L.fTop+L.neckY)/2,'translate(-50%,-50%) rotate(-90deg)');
+}
+
+/* ---------- state ---------- */
+const P=[]; const slots=[...Array(21)].map(()=>({k:0,src:-1,t:0,closed:0})); let slotPtr=0;
+const traces=[]; const pings=[]; const gateFlash=Array(7).fill(0);
+let spawnAcc=0, dashLog=[], landedRecent=[];
+const tileName=t=>`Hook ${t.h+1} · B${t.b+1} · C${t.c+1}`;
+
+function pickTile(){
+  if(active<2) return 40; // one lonely ad
+  let tot=0; for(const t of L.tiles) tot+=t.w; let r=Math.random()*tot;
+  for(let i=0;i<L.tiles.length;i++){r-=L.tiles[i].w; if(r<=0) return i;} return 0;
+}
+function spawn(){
+  const ti=pickTile(), t=L.tiles[ti];
+  // targeting changes who you reach
+  const pGood = active>=1 ? 0.6 : 0.3;
+  P.push({x:t.x,y:t.y,vx:0,vy:0,lane:(Math.random()*2-1)*0.9,good:Math.random()<pGood,src:ti,st:'flow',t:0,a:1,gate:0,sp:0.9+Math.random()*0.5});
+}
+
+/* ---------- sim ---------- */
+function step(dt){
+  // spawn rate scales with creative engine
+  const rate = active>=2 ? 34 : 12;
+  spawnAcc+=dt*rate; while(spawnAcc>1 && P.length<280){spawn();spawnAcc--;}
+  const speed=H*0.16;
+  for(let i=P.length-1;i>=0;i--){
+    const p=P[i]; p.t+=dt;
+    if(p.st==='flow'){
+      // fall from tile into funnel mouth
+      p.y+=speed*p.sp*dt*(p.y<L.fTop?1.3:1);
+      const tx=L.cx+p.lane*hw(p.y)*0.85; p.x+=(tx-p.x)*Math.min(1,dt*(p.y<L.fTop?2:5));
+      // targeting: repel bad-fit at the mouth
+      if(active>=1 && !p.good && !p.tg && p.y>L.fTop-4){p.tg=1; if(Math.random()<0.45){reject(p);continue;}}
+      // application gates
+      while(p.gate<7 && p.y>L.gates[p.gate]){
+        const g=p.gate++; if(active>=3){
+          if((!p.good && Math.random()<0.32)||(p.good&&Math.random()<0.02)){gateFlash[g]=1;reject(p);break;}
+        }
+      }
+      if(p.st!=='flow') continue;
+      // stall after the application
+      if(!p.sc && p.y>L.neckY+H*0.02){p.sc=1; if(p.good && Math.random()<0.4){p.st='stall';p.t=0;p.vx=(W*0.12)*(0.8+Math.random()*0.4);continue;}}
+      if(p.y>=L.calTop-2) land(p,i);
+    } else if(p.st==='reject'){
+      p.x+=p.vx*dt; p.y+=p.vy*dt; p.vy+=H*0.4*dt; p.a-=dt*0.9; if(p.a<=0) P.splice(i,1);
+    } else if(p.st==='stall'){
+      p.x+=p.vx*dt; p.vx*=Math.pow(0.08,dt); p.y+=H*0.01*dt;
+      if(p.t>0.9){
+        if(active>=4){p.st='ret';p.t=0;p.x0=p.x;p.y0=p.y;pings.push({x:p.x,y:p.y,t:0});}
+        else {p.a-=dt*1.2; if(p.a<=0) P.splice(i,1);}
+      }
+    } else if(p.st==='ret'){ // arc back into the stream
+      const k=Math.min(1,p.t/0.9), e=k*k*(3-2*k);
+      const ex=L.cx, ey=L.calTop-4;
+      p.x=p.x0+(ex-p.x0)*e; p.y=p.y0+(ey-p.y0)*e - Math.sin(e*Math.PI)*H*0.06;
+      if(k>=1) land(p,i);
+    } else if(p.st==='land'){
+      const s=L.slots[p.slot]; const k=Math.min(1,p.t/0.35);
+      p.x+=(s.x-p.x)*k; p.y+=(s.y-p.y)*k;
+      if(p.t>0.35){commit(p); P.splice(i,1);}
+    }
+  }
+  // tiles: winners grow, others decay toward 1
+  if(active>=6) for(const t of L.tiles) t.w+= (1-t.w)*dt*0.02;
+  for(let g=0;g<7;g++) gateFlash[g]=Math.max(0,gateFlash[g]-dt*3);
+  for(let i=traces.length-1;i>=0;i--){traces[i].t+=dt; if(traces[i].t>2.2) traces.splice(i,1);}
+  for(let i=pings.length-1;i>=0;i--){pings[i].t+=dt; if(pings[i].t>0.8) pings.splice(i,1);}
+  for(const s of slots){ if(s.closed && active>=6) s.closed+=dt; }
+}
+function reject(p){p.st='reject';p.vx=(p.x<L.cx?-1:1)*W*(0.15+Math.random()*0.15);p.vy=-H*0.05;p.good=false;}
+function land(p,i){p.st='land';p.t=0;p.slot=slotPtr;slotPtr=(slotPtr+1)%21;}
+function commit(p){
+  const s=slots[p.slot]; s.k=p.good?2:1; s.src=p.src; s.t=performance.now(); s.closed=0;
+  landedRecent.push(p.good?1:0); if(landedRecent.length>30) landedRecent.shift();
+  if(active>=5){ dashLog.unshift({n:tileName(L.tiles[p.src]),good:p.good,won:false}); dashLog.length=Math.min(dashLog.length,5); }
+  // testing loop: some good appointments close → trace back to the ad
+  if(active>=6 && p.good && Math.random()<0.35){
+    s.closed=0.001; const t=L.tiles[p.src]; t.w=Math.min(14,t.w+3.5);
+    if(traces.length<3) traces.push({from:L.slots[p.slot],to:t,t:0});
+    if(dashLog[0]) dashLog[0].won=true;
+  }
+  renderDash();
+}
+function renderDash(){
+  dashRows.innerHTML=dashLog.map(r=>`<div class="row ${r.won?'won':''}"><span>${r.n}</span><i>${r.won?'$ closed':(r.good?'booked':'junk')}</i></div>`).join('');
+}
+
+/* ---------- draw ---------- */
+function draw(now){
+  ctx.clearRect(0,0,W,H);
+  // operator frame + scan line
+  if(active>=7){
+    ctx.strokeStyle=`rgba(${GOLD},.25)`;ctx.lineWidth=1;ctx.setLineDash([4,6]);
+    roundRect(8,8,W-16,H-16,14);ctx.stroke();ctx.setLineDash([]);
+    const sy=((now/2600)%1)*H; const gr=ctx.createLinearGradient(0,sy-30,0,sy);
+    gr.addColorStop(0,`rgba(${GOLD},0)`);gr.addColorStop(1,`rgba(${GOLD},.07)`);ctx.fillStyle=gr;ctx.fillRect(0,sy-30,W,30);
+  }
+  // ad tiles
+  const maxW=Math.max(...L.tiles.map(t=>t.w));
+  L.tiles.forEach((t,i)=>{
+    let a, sz=t.s;
+    if(active<2){ a = i===40?0.9:0.06; }
+    else { const r=(t.w-1)/Math.max(1,maxW-1); a=active>=6?0.18+0.82*r:0.6; sz=t.s*(1+(active>=6?r*0.9:0)); }
+    ctx.fillStyle=`rgba(${GOLD},${a})`; ctx.fillRect(t.x-sz/2,t.y-sz/2,sz,sz);
+  });
+  // funnel walls
+  ctx.lineWidth=1.5;
+  ctx.strokeStyle='rgba(255,255,255,.16)';
+  for(const side of [-1,1]){
+    ctx.beginPath();
+    for(let y=L.fTop;y<=L.calTop;y+=4){const x=L.cx+side*hw(y);y===L.fTop?ctx.moveTo(x,y):ctx.lineTo(x,y);}
+    ctx.stroke();
+  }
+  // targeting mouth
+  if(active>=1){ctx.strokeStyle=`rgba(${GOLD},.5)`;ctx.setLineDash([3,5]);ctx.beginPath();ctx.ellipse(L.cx,L.fTop,L.topHW,H*0.018,0,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);}
+  // gates
+  L.gates.forEach((gy,g)=>{
+    const w=hw(gy); const on=active>=3;
+    ctx.strokeStyle=on?`rgba(${GOLD},${0.35+gateFlash[g]*0.6})`:'rgba(255,255,255,.06)';
+    ctx.lineWidth=on?1.5+gateFlash[g]*1.5:1;
+    ctx.beginPath();ctx.moveTo(L.cx-w,gy);ctx.lineTo(L.cx+w,gy);ctx.stroke();
+    if(on){ctx.fillStyle=`rgba(${GOLD},.7)`;ctx.font='600 9px Inter';ctx.textAlign='right';ctx.fillText(g+1,L.cx-w-6,gy+3);}
+  });
+  // follow-up arc guide
+  if(active>=4){
+    ctx.strokeStyle=`rgba(${GOLD},.28)`;ctx.setLineDash([2,4]);ctx.beginPath();
+    const sx=L.cx+L.neckHW+W*0.14, sy=L.neckY+H*0.05;
+    ctx.moveTo(L.cx+L.neckHW,L.neckY+H*0.03);ctx.quadraticCurveTo(sx+W*0.02,sy,sx,sy+H*0.02);
+    ctx.quadraticCurveTo(sx-W*0.04,L.calTop-H*0.05,L.cx+4,L.calTop-4);ctx.stroke();ctx.setLineDash([]);
+  }
+  // calendar
+  L.slots.forEach((sl,i)=>{
+    const s=slots[i];
+    ctx.fillStyle = s.k===2?`rgba(${GOLD},.9)`: s.k===1?`rgba(${GRAY},.55)`:'rgba(255,255,255,.05)';
+    roundRect(sl.x-sl.w/2,sl.y-sl.h/2,sl.w,sl.h,3);ctx.fill();
+    if(s.k===2 && s.closed>0 && active>=6){ctx.fillStyle='#141414';ctx.font='800 '+Math.min(13,sl.h*0.6)+'px Poppins';ctx.textAlign='center';ctx.fillText('$',sl.x,sl.y+sl.h*0.22);}
+  });
+  ctx.strokeStyle='rgba(255,255,255,.12)';ctx.lineWidth=1;roundRect(L.cx-L.calHW-4,L.calTop-6,L.calHW*2+8,L.calBot-L.calTop+12,6);ctx.stroke();
+  // traces: closed job → back to its ad (route up the right side)
+  for(const tr of traces){
+    const k=Math.min(1,tr.t/1.1), fade=tr.t>1.4?1-(tr.t-1.4)/0.8:1;
+    const rx=L.rx, by=L.calBot+30;
+    const pts=[[tr.from.x,tr.from.y],[tr.from.x,by],[rx,by],[rx,tr.to.y+18],[tr.to.x,tr.to.y+18],[tr.to.x,tr.to.y]];
+    drawPartial(pts,k,`rgba(${GOLD},${0.85*fade})`);
+  }
+  // pings (follow-up text bubble)
+  for(const pg of pings){const r=4+pg.t*14;ctx.strokeStyle=`rgba(${GOLD},${1-pg.t/0.8})`;ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(pg.x,pg.y,r,0,Math.PI*2);ctx.stroke();}
+  // particles
+  for(const p of P){
+    const c=p.good?GOLD:GRAY; const a=p.a*(p.st==='stall'?0.55:1);
+    ctx.fillStyle=`rgba(${c},${a})`;ctx.beginPath();ctx.arc(p.x,p.y,p.good?2.4:2,0,Math.PI*2);ctx.fill();
+    if(p.st==='stall'){ctx.strokeStyle=`rgba(${GOLD},${a})`;ctx.beginPath();ctx.arc(p.x,p.y,4.5,0,Math.PI*2);ctx.stroke();}
+  }
+  // meter
+  const q=landedRecent.length?Math.round(100*landedRecent.reduce((a,b)=>a+b,0)/landedRecent.length):0;
+  mQ.style.width=q+'%';
+}
+function roundRect(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+function drawPartial(pts,k,col){
+  let len=0; const seg=[]; for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);len+=d;}
+  let rem=len*k; ctx.strokeStyle=col;ctx.lineWidth=1.8;ctx.beginPath();ctx.moveTo(pts[0][0],pts[0][1]);
+  for(let i=1;i<pts.length&&rem>0;i++){const d=seg[i-1],f=Math.min(1,rem/d);ctx.lineTo(pts[i-1][0]+(pts[i][0]-pts[i-1][0])*f,pts[i-1][1]+(pts[i][1]-pts[i-1][1])*f);rem-=d;}
+  ctx.stroke();
+}
+
+/* ---------- scroll → stage ---------- */
+function onScroll(){
+  if(RM) return;
+  const r=engine.getBoundingClientRect(), vh=innerHeight;
+  const prog=Math.max(0,Math.min(0.9999,(-r.top)/(r.height-vh)));  // 0..1 through the pinned section
+  const f=prog*9; const i=Math.floor(f);
+  if(i!==card){card=i; cards.forEach((c,j)=>c.classList.toggle('on',j===i));}
+  active=Math.min(7,i);
+  railSpans.forEach((s,j)=>s.style.setProperty('--f',Math.max(0,Math.min(1,f-(j+1)))));
+  railL.forEach((s,j)=>s.classList.toggle('on',j<active));
+  sync();
+}
+function sync(){
+  labs.forEach(l=>l.classList.toggle('on',active>=+l.dataset.s));
+  dash.classList.toggle('on',active>=5); op.classList.toggle('on',active>=7);
+}
+
+/* ---------- loop ---------- */
+let last=performance.now(), running=false;
+function frame(now){const dt=Math.min(0.05,(now-last)/1000);last=now;step(dt);draw(now);if(running)requestAnimationFrame(frame);}
+new IntersectionObserver(es=>{const v=es[0].isIntersecting; if(v&&!running){running=true;last=performance.now();requestAnimationFrame(frame);} running=v;},{rootMargin:'100px'}).observe(stage);
+
+addEventListener('resize',()=>{layout();});
+addEventListener('scroll',onScroll,{passive:true});
+layout();
+if(RM){active=7;sync();cards.forEach(c=>c.classList.add('on'));} else {cards[0].classList.add('on');onScroll();}
+})();
 </script>
 </body>
 </html>
