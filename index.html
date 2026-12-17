@@ -285,6 +285,20 @@ footer .member-f img{height:30px;width:auto}
 .tcard h3{font-size:19px}
 .tcard p{font-size:14px;color:var(--ink-2)}
 .tcard .more{font-size:13px;font-weight:700;margin-top:4px}
+/* compare */
+.compare{border-top:1px solid var(--line)}
+.compare .wrap{max-width:1040px}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:32px;font-size:15px;text-align:left}
+.cmp th,.cmp td{padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{font-family:Poppins,sans-serif;font-size:16px;font-weight:700;color:var(--ink-2);border-bottom:2px solid var(--pebble)}
+.cmp tbody th{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);width:19%}
+.cmp td{color:var(--ink-2)}
+.cmp .us{background:var(--gold-tint);color:var(--charcoal);font-weight:600;border-left:2px solid var(--gold);border-right:2px solid var(--gold)}
+.cmp thead .us{background:var(--charcoal);color:#fff;border-color:var(--charcoal);border-radius:10px 10px 0 0}
+.cmp thead .us span{color:var(--gold)}
+.cmp tbody tr:last-child .us{border-bottom:2px solid var(--gold);border-radius:0 0 10px 10px}
+.compare .cta{margin-top:34px}
+.compare .fine{font-size:13px;color:var(--ink-3);margin-top:12px}
 /* results */
 .results h2{max-width:20ch;margin:0 auto 10px}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:36px 0 22px}
@@ -387,6 +401,16 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   .stats .n{font-size:32px}
   footer .wrap{grid-template-columns:1fr}
   .pill{right:12px;bottom:12px}
+  .cmp thead{display:none}
+  .cmp,.cmp tbody{display:block}
+  .cmp tr{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px;background:#fff}
+  .cmp th,.cmp td{display:block;width:auto;padding:10px 16px}
+  .cmp tbody th{order:-2;width:auto;background:var(--ivory)}
+  .cmp td::before{content:attr(data-label);display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:2px}
+  .cmp .us,.cmp tbody tr:last-child .us{order:-1;border:none;border-left:4px solid var(--gold);border-radius:0}
+  .cmp .us::before{color:var(--gold-dark)}
+  .cmp tbody th,.cmp td{border-bottom:none;border-top:1px solid var(--line)}
+  .cmp tbody th{border-top:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* ── Survey Modal ───────────────────────────── */
@@ -533,6 +557,29 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <div class="vis"><span class="k">Component 7</span><span class="v">Operator-led, not junior-led</span><span class="s">The person you talk to on the strategy call is the person running your account. You get a direct line, a Basecamp board, and ongoing calls.</span></div>
     <div><span class="tag">Who runs it</span><h3>One throat to choke</h3><p>Not a fresh grad with a checklist. Not an outsourced media buyer. When appointments dip, you know exactly who to text, and they already saw it in the dashboard before you did.</p></div>
   </div>
+</div></section>
+
+<!-- COMPARE -->
+<section class="compare" id="compare"><div class="wrap center">
+  <span class="eyebrow">Burned before? Read this first</span>
+  <h2>Why contractors switch to us</h2>
+  <p class="lede" style="margin-top:12px">Most of our clients tried shared leads and a few agencies before they found us. Here's the difference, side by side.</p>
+  <table class="cmp">
+    <thead><tr><td></td><th scope="col">Shared lead sellers</th><th scope="col">Typical agency</th><th scope="col" class="us">More <span>Job</span> Calls</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">What you get</th><td data-label="Shared lead sellers">Names and numbers sold to several contractors</td><td data-label="Typical agency">Leads plus a monthly report</td><td data-label="More Job Calls" class="us">Exclusive sales appointments, booked on your calendar</td></tr>
+      <tr><th scope="row">Exclusivity</th><td data-label="Shared lead sellers">Shared. You race 3 or 4 other guys to the phone</td><td data-label="Typical agency">Usually yours, rarely checked</td><td data-label="More Job Calls" class="us">100% exclusive to your business. Never shared or resold</td></tr>
+      <tr><th scope="row">Guarantee</th><td data-label="Shared lead sellers">None. Maybe a credit if you fight for it</td><td data-label="Typical agency">&ldquo;Results.&rdquo; No number attached</td><td data-label="More Job Calls" class="us">100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100. In the contract</td></tr>
+      <tr><th scope="row">Contract</th><td data-label="Shared lead sellers">Pay per lead, good or bad</td><td data-label="Typical agency">6 to 12 month lock-ins are typical</td><td data-label="More Job Calls" class="us">100-day sprint. No long-term contracts</td></tr>
+      <tr><th scope="row">Who owns the ad account and data</th><td data-label="Shared lead sellers">Their platform. You rent access</td><td data-label="Typical agency">Often theirs. Leave and it leaves with them</td><td data-label="More Job Calls" class="us">You do, from day one: ad account, leads and customer data</td></tr>
+      <tr><th scope="row">Who you talk to</th><td data-label="Shared lead sellers">A support queue</td><td data-label="Typical agency">An account manager, not the person running your ads</td><td data-label="More Job Calls" class="us">The operator running your account. Direct line</td></tr>
+      <tr><th scope="row">Qualification</th><td data-label="Shared lead sellers">None</td><td data-label="Typical agency">A form fill</td><td data-label="More Job Calls" class="us">7-step application plus text and email follow-up before it hits your calendar</td></tr>
+      <tr><th scope="row">What gets measured</th><td data-label="Shared lead sellers">Cost per lead</td><td data-label="Typical agency">Clicks and impressions</td><td data-label="More Job Calls" class="us">Closed jobs, traced back to the ad that produced them</td></tr>
+      <tr><th scope="row">Trade focus</th><td data-label="Shared lead sellers">Anyone with a credit card</td><td data-label="Typical agency">Any business that pays</td><td data-label="More Job Calls" class="us">Deck, outdoor living and exterior trades only</td></tr>
+    </tbody>
+  </table>
+  <div class="cta"><a href="#" class="btn btn-gold" onclick="openSurveyModal(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Get More Job Calls</a>
+  <p class="fine">45 minutes on Google Meet. We'll tell you straight whether your market is a fit.</p></div>
 </div></section>
 
 <!-- TRADES -->
