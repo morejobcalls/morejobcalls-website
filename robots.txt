@@ -1,6 +1,6 @@
 # morejobcalls.com — robots.txt
 # All crawlers welcome, including AI/LLM crawlers (we want to be cited).
-# Updated 2026-12-17: added explicit groups for Claude-SearchBot, Claude-User, Applebot, Bingbot, Googlebot, DuckAssistBot.
+# Updated 2026-12-17: added Claude-SearchBot, Claude-User, DuckAssistBot; named groups now repeat the internal-file disallows.
 
 User-agent: *
 Allow: /
@@ -13,56 +13,147 @@ Disallow: /scripts/
 Disallow: /.github/
 
 # ── AI / LLM crawlers — explicitly allowed ──
+# A crawler with its own group ignores the * group, so each group repeats the internal-file disallows.
+# Googlebot/Bingbot/Applebot are deliberately NOT named: they use the * group.
 User-agent: GPTBot
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 User-agent: meta-externalagent
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 # ── Search engine crawlers (power Bing/Copilot, Google AI Overviews, Apple, DuckDuckGo answers) ──
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /index-v1-backup.html
+Disallow: /index-v2.html
+Disallow: /brand-guidelines.html
+Disallow: /temporary screenshots/
+Disallow: /node_modules/
+Disallow: /scripts/
+Disallow: /.github/
 
 Sitemap: https://morejobcalls.com/sitemap.xml
