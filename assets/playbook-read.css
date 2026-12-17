@@ -59,6 +59,17 @@
 .pbr .small{font-size:9pt;color:var(--ash)}
 .pbr .cta{display:inline-block;background:var(--gold);color:var(--charcoal);font-weight:800;text-decoration:none;padding:12px 22px;border-radius:8px;margin-top:6px}
 .pbr .foot{margin-top:26px;padding-top:12px;border-top:1px solid var(--pebble);font-size:8.5pt;color:var(--ash)}
+@media print{.pbr{background:var(--white);font-size:10pt;line-height:1.5}
+.pbr table{font-size:8.8pt}
+.pbr .toc li{padding:7px 0}
+.pbr .lede{font-size:12pt}
+.pbr .answer p{font-size:10.5pt}
+.pbr .foot{margin-top:14px}
+.pbr .sheet{box-shadow:none;margin:0;max-width:none;padding:0;break-before:auto}
+.pbr .sheet[id^=ch],.pbr .sheet.toc-sheet{break-before:page}
+.pbr .cover{page:cover;min-height:11in;height:11in;padding:.9in .85in;break-before:auto}
+.pbr a{text-decoration:none}
+.pbr h2,.pbr h3{break-after:avoid}}
 @media (max-width:640px){.pbr .sheet{padding:28px 20px;margin:0}
 .pbr .cover{min-height:auto}
 .pbr .cover h1{font-size:30pt}
@@ -91,5 +102,32 @@
 .pbr.unlocked .pbr-locked { max-height: none; overflow: visible; pointer-events: auto; user-select: auto; -webkit-user-select: auto; }
 .pbr.unlocked .pbr-locked > * { filter: none; }
 .pbr.unlocked .pbr-locked::after { display: none; }
+.pbr-act { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.pbr-url { display: block; font-size: 11.5px; color: #bdb6aa; letter-spacing: .2px; }
+.pbr-url strong { color: var(--ivory); font-weight: 700; }
+.pbr-url.light { color: var(--ash); margin-top: 8px; }
+.pbr-url.light strong { color: var(--charcoal); }
+.pbr-tools { display: none; max-width: 8.5in; margin: 12px auto; align-items: center; justify-content: space-between; gap: 10px 18px; flex-wrap: wrap; background: #fff; border: 1px solid var(--pebble); border-radius: 12px; padding: 12px 16px; }
+.pbr.unlocked .pbr-tools { display: flex; }
+.pbr-tools p { margin: 0; font-size: 14px; color: var(--ink); }
+.pbr-tools p span { display: block; font-size: 12px; color: var(--ash); }
+.pbr-print { display: inline-flex; align-items: center; gap: 8px; background: var(--charcoal); color: var(--ivory); border: 0; border-radius: 9px; padding: 11px 16px; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.pbr-print:hover { background: #2a2a2a; }
+.pbr-print svg { width: 18px; height: 18px; }
+@page { size: letter; margin: .7in .8in .75in; @bottom-center { content: "The Job Calls Playbook  \00B7  Read it online: morejobcalls.com/read  \00B7  Page " counter(page); font-family: Inter, Arial, sans-serif; font-size: 8pt; color: #8a8a8a; } }
+@page cover { margin: 0; @bottom-center { content: none; } }
+@media print {
+  body > :not(#pbr) { display: none !important; }
+  body { background: #fff !important; }
+  .pbr { padding: 0; background: #fff; }
+  .pbr .sheet { border-radius: 0; box-shadow: none; margin: 0; max-width: none; padding: 0; }
+  .pbr .cover { page: cover; min-height: 11in; height: 11in; padding: .9in .85in; border-radius: 0; }
+  .pbr-gate, .pbr-tools { display: none !important; }
+  .pbr-locked { max-height: none !important; overflow: visible !important; }
+  .pbr-locked > * { filter: none !important; }
+  .pbr-locked::after { display: none !important; }
+  .pbr-cta { break-inside: avoid; }
+  .pbr .cta { box-shadow: none; }
+}
 @media (max-width: 640px) { .pbr { padding: 0 0 30px; } .pbr .sheet { border-radius: 0; margin: 0 0 8px; } .pbr .cover { padding: 40px 22px; } .pbr-gate { margin: 16px 12px -300px; padding: 24px 20px; } }
 
