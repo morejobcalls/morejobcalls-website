@@ -46,7 +46,7 @@
       "description": "MoreJobCalls.com is a marketing company for deck builders and other home-service contractors that books exclusive sales appointments onto the owner's calendar instead of selling shared leads. It serves deck, patio cover, pergola, fence, pool, siding, window, landscaping and roofing contractors across the United States, backed by a written guarantee: 100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100.",
       "slogan": "Exclusive appointments. No shared leads. Guaranteed.",
       "founder": {
-        "@id": "https://morejobcalls.com/#spencer"
+        "@id": "https://morejobcalls.com/authors/spencer-wright/#person"
       },
       "areaServed": {
         "@type": "Country",
@@ -108,7 +108,7 @@
     },
     {
       "@type": "Person",
-      "@id": "https://morejobcalls.com/#spencer",
+      "@id": "https://morejobcalls.com/authors/spencer-wright/#person",
       "name": "Spencer Wright",
       "jobTitle": "Founder and CEO",
       "worksFor": {
@@ -154,6 +154,7 @@ fbq('init', '839107878270720');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=839107878270720&ev=PageView&noscript=1" alt=""></noscript>
+<script src="/assets/ab.js"></script>
 
 <style>
 :root{
@@ -212,6 +213,11 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 .hero .sub b{color:var(--charcoal)}
 .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .hero .fine{font-size:13px;color:var(--ink-3);margin-top:14px}
+.hero .trustrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:18px;font-size:13px;font-weight:600;color:var(--ink-2)}
+.hero .trustrow a{color:var(--ink-2);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.hero .trustrow a:hover{color:var(--charcoal);text-decoration:underline}
+.hero .trustrow b{color:var(--charcoal)}
+.hero .trustrow svg{width:66px;height:12px;flex:none}
 .leadcard{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 60px -24px rgba(0,0,0,.25);padding:28px 26px}
 .leadcard h2,.leadcard h3{font-size:15px;font-weight:700;text-align:center;margin-bottom:18px;line-height:1.4}
 .leadcard label{display:block;font-size:12px;font-weight:700;color:var(--ink-2);margin:12px 0 5px}
@@ -222,10 +228,12 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 /* stats band */
 .stats{background:var(--charcoal);color:#fff;padding:44px 0}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.stats div{padding:8px 20px;text-align:center;border-left:1px solid rgba(255,255,255,.14)}
-.stats div:first-child{border-left:none}
+.stats .wrap>div{padding:8px 20px;text-align:center;border-left:1px solid rgba(255,255,255,.14)}
+.stats .wrap>div:first-child{border-left:none}
 .stats .n{font-family:Poppins,sans-serif;font-size:40px;font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums}
 .stats .l{font-size:15px;font-weight:700;margin-top:6px;color:rgba(255,255,255,.9)}
+.stats .sub{grid-column:1/-1;margin:28px 0 0;padding:20px 20px 0;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font-size:14.5px;font-weight:600;color:rgba(255,255,255,.78)}
+.stats .sub b{color:#fff;font-weight:800}
 /* trust video */
 .trust h2{max-width:22ch;margin:0 auto 32px}
 .video{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 70px -30px rgba(0,0,0,.5);border:3px solid var(--charcoal)}
@@ -273,6 +281,20 @@ footer .member-f img{height:30px;width:auto}
 .tcard h3{font-size:19px}
 .tcard p{font-size:14px;color:var(--ink-2)}
 .tcard .more{font-size:13px;font-weight:700;margin-top:4px}
+/* compare */
+.compare{border-top:1px solid var(--line)}
+.compare .wrap{max-width:1040px}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:32px;font-size:15px;text-align:left}
+.cmp th,.cmp td{padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp thead th{font-family:Poppins,sans-serif;font-size:16px;font-weight:700;color:var(--ink-2);border-bottom:2px solid var(--pebble)}
+.cmp tbody th{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);width:19%}
+.cmp td{color:var(--ink-2)}
+.cmp .us{background:var(--gold-tint);color:var(--charcoal);font-weight:600;border-left:2px solid var(--gold);border-right:2px solid var(--gold)}
+.cmp thead .us{background:var(--charcoal);color:#fff;border-color:var(--charcoal);border-radius:10px 10px 0 0}
+.cmp thead .us span{color:var(--gold)}
+.cmp tbody tr:last-child .us{border-bottom:2px solid var(--gold);border-radius:0 0 10px 10px}
+.compare .cta{margin-top:34px}
+.compare .fine{font-size:13px;color:var(--ink-3);margin-top:12px}
 /* results */
 .results h2{max-width:20ch;margin:0 auto 10px}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:36px 0 22px}
@@ -356,7 +378,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 @media(max-width:960px){
   .hero .wrap,.steps .wrap,.guarantee .wrap,.final .wrap,.founder .wrap{grid-template-columns:1fr}
   .stats .wrap{grid-template-columns:1fr 1fr;row-gap:24px}
-  .stats div:nth-child(3){border-left:none}
+  .stats .wrap>div:nth-child(3){border-left:none}
   .pillars .wrap{grid-template-columns:1fr} .pillar.moss{grid-template-columns:1fr}
   .tgrid,.rgrid{grid-template-columns:1fr 1fr}
   .qgrid{grid-template-columns:1fr 1fr}
@@ -372,8 +394,19 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   .tgrid,.rgrid,.qgrid{grid-template-columns:1fr}
   .receipts{columns:1}
   .stats .n{font-size:32px}
+  .stats .sub{margin-top:4px;gap:6px 18px;font-size:13.5px}
   footer .wrap{grid-template-columns:1fr}
   .pill{right:12px;bottom:12px}
+  .cmp thead{display:none}
+  .cmp,.cmp tbody{display:block}
+  .cmp tr{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px;background:#fff}
+  .cmp th,.cmp td{display:block;width:auto;padding:10px 16px}
+  .cmp tbody th{order:-2;width:auto;background:var(--ivory)}
+  .cmp td::before{content:attr(data-label);display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:2px}
+  .cmp .us,.cmp tbody tr:last-child .us{order:-1;border:none;border-left:4px solid var(--gold);border-radius:0}
+  .cmp .us::before{color:var(--gold-dark)}
+  .cmp tbody th,.cmp td{border-bottom:none;border-top:1px solid var(--line)}
+  .cmp tbody th{border-top:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* ── Survey Modal ───────────────────────────── */
@@ -476,11 +509,18 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 <section class="hero"><div class="wrap">
   <div>
     <span class="eyebrow">For deck, patio cover, fence &amp; roofing companies doing $500K+</span>
-    <h1>Exclusive Sales Appointments. <span class="gold">Booked on Your Calendar.</span> Guaranteed.</h1>
+    <h1 data-ab-slot="hero_h1">Exclusive Sales Appointments. <span class="gold">Booked on Your Calendar.</span> Guaranteed.</h1>
+    <template data-ab="hero_h1:b">Do you know where next month's deck jobs are coming from? <span class="gold">We do.</span></template>
+    <script>window.mjcAbApply&&mjcAbApply()</script>
     <p class="sub"><b>More Job Calls</b> isn't another agency that sells you leads and wishes you luck. We build and run the system that puts qualified homeowners on your calendar. <b>100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100.</b></p>
     <div class="cta-row">
       <a href="#" class="btn btn-gold" onclick="openSurveyModal(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Get More Job Calls</a>
       <a href="#results" class="btn btn-ghost">See the Results</a>
+    </div>
+    <div class="trustrow">
+      <a href="https://clutch.co/profile/morejobcallscom" target="_blank" rel="noopener"><svg viewBox="0 0 120 22" fill="#c7963f" aria-hidden="true"><defs><path id="trStar" d="M11 1l3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L11 16.8l-6.4 3.6 1.5-7.1L.7 8.4l7.2-.8z"/></defs><use href="#trStar"/><use href="#trStar" x="24.5"/><use href="#trStar" x="49"/><use href="#trStar" x="73.5"/><use href="#trStar" x="98"/></svg><span><b>5.0 on Clutch</b> · 6 reviews</span></a>
+      <a href="#client-calls">15 contractors on recorded calls</a>
+      <span>NADRA member</span>
     </div>
     <p class="fine">45 minutes on Google Meet. We'll tell you exactly what we'd run in your market, and what it costs.</p>
   </div>
@@ -496,10 +536,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 
 <!-- STATS -->
 <div class="stats"><div class="wrap">
-  <div><div class="n">100+</div><div class="l">Contractor accounts since 2024</div></div>
+  <div><div class="n">20,000+</div><div class="l">Exclusive appointments booked</div></div>
+  <div><div class="n">4,000+</div><div class="l">Jobs signed</div></div>
   <div><div class="n">$100M+</div><div class="l">In client-booked jobs</div></div>
-  <div><div class="n">$10M+</div><div class="l">Lifetime ad spend managed</div></div>
   <div><div class="n">3x</div><div class="l">Risk reversal: fee back + $2,000 + free work, in your contract</div></div>
+  <p class="sub"><span><b>100+</b> contractor businesses since 2024</span><span><b>$10M+</b> lifetime ad spend</span><span><b>25+</b> active builders</span><span>Clients in <b>16 states</b></span></p>
 </div></div>
 
 <!-- SHORT ANSWER (for Google + AI answers) -->
@@ -558,7 +599,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 </div></section>
 
 <!-- PARTNER VIDEO -->
-<section class="partner center"><div class="wrap">
+<section class="partner center" id="client-calls"><div class="wrap">
   <h2>Words from our clients</h2>
   <div class="video" data-vid="T9rqN3_zWAM">
     <img width="960" height="540" src="/assets/thumbs/T9rqN3_zWAM.webp" alt="15 contractors on recorded calls with More Job Calls: where they were before and what happened after" loading="lazy">
@@ -641,6 +682,29 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   </div>
 </section>
 
+<!-- COMPARE -->
+<section class="compare" id="compare"><div class="wrap center">
+  <span class="eyebrow">Burned before? Read this first</span>
+  <h2>Why contractors switch to us</h2>
+  <p class="lede" style="margin-top:12px">Most of our clients tried shared leads and a few agencies before they found us. Here's the difference, side by side.</p>
+  <table class="cmp">
+    <thead><tr><td></td><th scope="col">Shared lead sellers</th><th scope="col">Typical agency</th><th scope="col" class="us">More <span>Job</span> Calls</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">What you get</th><td data-label="Shared lead sellers">Names and numbers sold to several contractors</td><td data-label="Typical agency">Leads plus a monthly report</td><td data-label="More Job Calls" class="us">Exclusive sales appointments, booked on your calendar</td></tr>
+      <tr><th scope="row">Exclusivity</th><td data-label="Shared lead sellers">Shared. You race 3 or 4 other guys to the phone</td><td data-label="Typical agency">Usually yours, rarely checked</td><td data-label="More Job Calls" class="us">100% exclusive to your business. Never shared or resold</td></tr>
+      <tr><th scope="row">Guarantee</th><td data-label="Shared lead sellers">None. Maybe a credit if you fight for it</td><td data-label="Typical agency">&ldquo;Results.&rdquo; No number attached</td><td data-label="More Job Calls" class="us">100 exclusive appointments in 100 days, or you get paid three ways: a 100% refund, a $2,000 check from us, and we keep working for free until we hit 100. In the contract</td></tr>
+      <tr><th scope="row">Contract</th><td data-label="Shared lead sellers">Pay per lead, good or bad</td><td data-label="Typical agency">6 to 12 month lock-ins are typical</td><td data-label="More Job Calls" class="us">100-day sprint. No long-term contracts</td></tr>
+      <tr><th scope="row">Who owns the ad account and data</th><td data-label="Shared lead sellers">Their platform. You rent access</td><td data-label="Typical agency">Often theirs. Leave and it leaves with them</td><td data-label="More Job Calls" class="us">You do, from day one: ad account, contacts and customer data</td></tr>
+      <tr><th scope="row">Who you talk to</th><td data-label="Shared lead sellers">A support queue</td><td data-label="Typical agency">An account manager, not the person running your ads</td><td data-label="More Job Calls" class="us">The operator running your account. Direct line</td></tr>
+      <tr><th scope="row">Qualification</th><td data-label="Shared lead sellers">None</td><td data-label="Typical agency">A form fill</td><td data-label="More Job Calls" class="us">7-step application plus text and email follow-up before it hits your calendar</td></tr>
+      <tr><th scope="row">What gets measured</th><td data-label="Shared lead sellers">Cost per lead</td><td data-label="Typical agency">Clicks and impressions</td><td data-label="More Job Calls" class="us">Closed jobs, traced back to the ad that produced them</td></tr>
+      <tr><th scope="row">Trade focus</th><td data-label="Shared lead sellers">Anyone with a credit card</td><td data-label="Typical agency">Any business that pays</td><td data-label="More Job Calls" class="us">Deck, outdoor living and exterior trades only</td></tr>
+    </tbody>
+  </table>
+  <div class="cta"><a href="#" class="btn btn-gold" onclick="openSurveyModal(event)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Get More Job Calls</a>
+  <p class="fine">45 minutes on Google Meet. We'll tell you straight whether your market is a fit.</p></div>
+</div></section>
+
 <!-- TRADES -->
 <section class="trades" id="trades"><div class="wrap center">
   <span class="eyebrow">Who we serve</span>
@@ -691,7 +755,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
     <figure><img width="1440" height="1304" src="/assets/wins/win-mike-b-100k-deck-appt-2026-06-30.webp" alt="Mike B. text: ~$100K deck in the pipeline" loading="lazy"><figcaption><b>Mike B.</b> · ~$100,000 deck from one booked appointment</figcaption></figure>
     <figure><img width="690" height="223" src="/assets/wins/win-roofer-12of20-roofs-from-marketing-2026-06-19.webp" alt="Roofing client text: 12 of 20 roofs this month from marketing" loading="lazy"><figcaption><b>Roofing contractor</b> · 12 of 20 roofs this month from the system, by the 19th</figcaption></figure>
   </div>
-  <div class="center" style="margin-top:34px"><a href="#" class="btn btn-gold" onclick="openSurveyModal(event)">Get More Job Calls</a><p class="lede" style="font-size:14px;margin-top:12px;color:var(--ink-3)">Want more? <a href="/wins.html">Every client win, in one place →</a></p></div>
+  <div class="center" style="margin-top:34px"><a href="#" class="btn btn-gold" onclick="openSurveyModal(event)">Get More Job Calls</a><p class="lede" style="font-size:14px;margin-top:12px;color:var(--ink-3)">Want more? <a href="/results/">Every client win, in one place →</a></p></div>
 </div></section>
 
 <!-- GUARANTEE -->
@@ -785,7 +849,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   </div>
   <div><h3>Learn</h3><ul><li><a href="/learn/">All guides</a></li><li><a href="/learn/angi-homeadvisor-alternatives-for-contractors/">Get jobs in 2026</a></li><li><a href="/learn/google-ads-vs-meta-ads-for-contractors/">Google vs Meta ads</a></li><li><a href="/learn/why-contractor-leads-dont-answer/">Fix lead follow-up</a></li></ul></div>
   <div><h3>Services</h3><ul><li><a href="/contractor-marketing-agency/">Contractor marketing agency</a></li><li><a href="/exclusive-contractor-leads/">Exclusive contractor leads</a></li><li><a href="/home-improvement-leads/">Home improvement leads</a></li><li><a href="/google-ads-management-for-contractors/">Google Ads management</a></li><li><a href="/contractor-seo-agency/">Contractor SEO</a></li><li><a href="/fractional-cmo-for-contractors/">Fractional CMO</a></li></ul></div>
-  <div><h3>Company</h3><ul><li><a href="/about/">About</a></li><li><a href="#results">Results</a></li><li><a href="/wins.html">Client wins</a></li><li><a href="/trades/">Trades we serve</a></li></ul></div>
+  <div><h3>Company</h3><ul><li><a href="/about/">About</a></li><li><a href="#results">Results</a></li><li><a href="/results/">Client wins</a></li><li><a href="/trades/">Trades we serve</a></li></ul></div>
   <div><h3>Trades</h3><ul><li><a href="/trades/deck-builder-marketing/">Decking</a></li><li><a href="/trades/patio-cover-marketing/">Patio covers</a></li><li><a href="/trades/fence-company-marketing/">Fencing</a></li><li><a href="/trades/roofing-leads/">Roofing</a></li><li><a href="/trades/">All trades →</a></li></ul></div>
   <div class="legal"><span>© 2026 More Job Calls. All rights reserved. · <a href="#" data-c="tel">Call or text</a> · <a href="#" data-c="mail">Email</a></span><span><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Service</a> · <a href="https://www.youtube.com/@spencerwrightofficial" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/spencerwrightofficial/" target="_blank" rel="noopener">Instagram</a></span></div>
 </div></footer>
