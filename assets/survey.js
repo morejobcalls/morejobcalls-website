@@ -348,7 +348,7 @@ function svBook() {
     if (res.status === 200 && res.body.ok) {
       btn.textContent = 'Booked! One sec…';
       // Same confirmation pages the paid funnel uses (ICP fires the BookedCall pixel; non-ICP does not).
-      var page = (svLead.icp === 'no') ? '/scheduled/' : '/confirmation/';
+      var page = (svLead.icp === 'no') ? '/scheduled/' : '/booked/'; // /booked/ = organic post-booking page (2026-12-17); paid funnel keeps /confirmation/
       location.href = 'https://apply.morejobcalls.com' + page + '?c=' + encodeURIComponent(res.body.contactId||'') + '&cal=' + encodeURIComponent(res.body.calendarId||'');
       return;
     }
