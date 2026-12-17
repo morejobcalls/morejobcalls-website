@@ -194,3 +194,13 @@ table.mjc-table { width: 100%; border-collapse: collapse; background: var(--whit
 .team-card .role { font-size: 13px; color: var(--ash); }
 .note { font-size: 14px; color: var(--ash); }
 @media (max-width: 560px) { .mid-cta { flex-direction: column; align-items: flex-start; } }
+
+.takeaway-more { max-width: 68ch; margin: 16px 0 0; font-size: 16px; color: var(--ink); }
+.hero .takeaway-more + .takeaway-more { margin-top: 10px; }
+.related-card .card-img { display: block; width: calc(100% + 40px); max-width: none; height: auto; aspect-ratio: 16/9; object-fit: cover; margin: -18px -20px 12px; border-radius: 12px 12px 0 0; }
+details.depth { margin-top: 6px; }
+details.depth > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; font-weight: 800; color: var(--gold-dark); min-height: 44px; }
+details.depth > summary::-webkit-details-marker { display: none; }
+details.depth > summary:after { content: "+"; font-size: 20px; font-weight: 400; }
+details.depth[open] > summary { margin-bottom: 10px; }
+details.depth[open] > summary:after { content: "\2013"; }
