@@ -481,12 +481,18 @@ document.addEventListener('click', function (e) {
     + ".zc-dot{width:9px;height:9px;border-radius:50%;background:#c7963f;flex:0 0 9px}.zc-step.on .zc-dot{animation:zcPulse .9s ease-in-out infinite}"
     + ".zc-step.ok .zc-dot{background:#1f9d5c;animation:none}@keyframes zcPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.45}}"
     + ".zc-result{margin-top:12px;padding:12px 14px;border-radius:10px;background:#f2f8f4;border:1px solid #cfe7d8;color:#1d3b2a;font-size:14px;line-height:1.5}"
+    + ".zc-city{margin:8px 0 0;font-size:14px;color:#4b4b4b;display:flex;align-items:center;gap:7px;min-height:0}.zc-city:empty{display:none}"
+    + ".zc-city.zc-found,.zc-city.zc-found b{color:#14532d!important;opacity:1!important}.zc-found b{font-weight:700}.zc-city.zc-miss{color:#b42318!important;opacity:1!important;font-size:13px}.zc-city.zc-looking{color:#4b4b4b!important;opacity:1!important}"
+    + ".zc-pin{width:12px;height:16px;flex:0 0 12px;background:#c7963f;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 16'%3E%3Cpath d='M6 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6zm0 8.3A2.3 2.3 0 1 1 6 3.7a2.3 2.3 0 0 1 0 4.6z'/%3E%3C/svg%3E\") center/contain no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 16'%3E%3Cpath d='M6 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6zm0 8.3A2.3 2.3 0 1 1 6 3.7a2.3 2.3 0 0 1 0 4.6z'/%3E%3C/svg%3E\") center/contain no-repeat}"
+    + ".zc-found .zc-pin{background:#1f9d5c}.zc-looking .zc-pin{animation:zcPulse .9s ease-in-out infinite}"
     + ".zc-result b{color:#14532d}.zc-err{color:#b42318;font-size:13px;margin-top:6px}.zc-zip{letter-spacing:.06em}";
   function css() { if (document.getElementById('zcCss')) return; var st = document.createElement('style'); st.id = 'zcCss'; st.textContent = CSS; document.head.appendChild(st); }
   function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
   function timeout(p, ms) { return Promise.race([p, wait(ms).then(function () { return null; })]); }
+  var zcCache = {};
   function lookup(zip) {
-    return timeout(fetch('https://api.zippopotam.us/us/' + zip).then(function (r) { return r.ok ? r.json() : null; })
+    if (zcCache[zip]) return zcCache[zip];
+    return zcCache[zip] = timeout(fetch('https://api.zippopotam.us/us/' + zip).then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) { var pl = d && d.places && d.places[0]; return pl ? (pl['place name'] + ', ' + pl['state abbreviation']) : ''; })
       .catch(function () { return ''; }), 2500);
   }
@@ -503,6 +509,7 @@ document.addEventListener('click', function (e) {
     var box = document.createElement('div'); box.className = 'zc';
     box.innerHTML = '<label for="' + uid + '">Your service area ZIP</label>'
       + '<input id="' + uid + '" class="zc-zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="e.g. 37203" aria-describedby="' + uid + 's">'
+      + '<p class="zc-city" aria-live="polite"></p>'
       + '<p class="zc-err zc-hide" role="alert">Enter a 5-digit US ZIP code.</p>'
       + '<button type="button" class="' + btn.className + '">Check Availability &rarr;</button>'
       + '<div class="zc-status" id="' + uid + 's" aria-live="polite"></div>';
@@ -510,7 +517,18 @@ document.addEventListener('click', function (e) {
     form.insertBefore(box, first);
     hide.forEach(function (el) { el.classList.add('zc-hide'); });
     var zin = box.querySelector('input'), go = box.querySelector('button'), err = box.querySelector('.zc-err'), status = box.querySelector('.zc-status');
-    zin.addEventListener('input', function () { zin.value = zin.value.replace(/\D/g, '').slice(0, 5); err.classList.add('zc-hide'); });
+    var cityEl = box.querySelector('.zc-city');
+    zin.addEventListener('input', function () {
+      zin.value = zin.value.replace(/\D/g, '').slice(0, 5); err.classList.add('zc-hide');
+      var z = zin.value;
+      if (z.length < 5) { cityEl.innerHTML = ''; cityEl.className = 'zc-city'; return; }
+      cityEl.className = 'zc-city zc-looking'; cityEl.innerHTML = '<span class="zc-pin"></span>Finding ' + z + '&hellip;';
+      lookup(z).then(function (city) {
+        if (zin.value !== z) return;
+        if (city) { cityEl.className = 'zc-city zc-found'; cityEl.innerHTML = '<span class="zc-pin"></span><b>' + city + '</b>'; }
+        else { cityEl.className = 'zc-city zc-miss'; cityEl.textContent = 'We couldn\u2019t find that ZIP. Double-check it?'; }
+      });
+    });
     zin.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); run(); } });
     go.addEventListener('click', run);
     var busy = false;
@@ -541,7 +559,7 @@ document.addEventListener('click', function (e) {
               ? '&#10003; ' + where + ': we can take on contractors in your area, and there are strategy session openings this week. Where should we send your times?'
               : '&#10003; ' + where + ': we can take on contractors in your area. The calendar is tight right now, so leave your info and we&rsquo;ll find you a time.';
             status.appendChild(res);
-            box.querySelector('label').classList.add('zc-hide'); zin.classList.add('zc-hide'); go.classList.add('zc-hide');
+            box.querySelector('label').classList.add('zc-hide'); zin.classList.add('zc-hide'); go.classList.add('zc-hide'); cityEl.classList.add('zc-hide');
             hide.forEach(function (el) { el.classList.remove('zc-hide'); });
             btn.innerHTML = 'See Open Times &rarr;';
             var f1 = form.querySelector('input:not([type="hidden"]):not(.zc-zip)'); if (f1) try { f1.focus({ preventScroll: true }); } catch (x) {}
