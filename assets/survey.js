@@ -17,6 +17,36 @@
 // ── CONFIG ──────────────────────────────────────────
 // Paste your GHL workflow webhook URL here:
 var SV_WEBHOOK = 'https://services.leadconnectorhq.com/hooks/X6hS5G8dcD7NqDBOVDNP/webhook-trigger/yDfTjpnjPzYYMYjU9msp';
+// Partial-lead capture (2026-12-17). The on-page lead cards collect name/email/phone, but nothing reached GHL until
+// the whole survey was finished, so anyone who quit at trade/size/revenue was lost. This posts the contact the moment
+// we have it to GHL "01.4 Lead | Partial Lead (form abandon)", the same dedicated webhook the apply LPs use, so the
+// main "01.3 New Lead – Website" workflow and Meta Lead events still fire only on a full submit.
+var SV_PARTIAL_WEBHOOK = 'https://services.leadconnectorhq.com/hooks/X6hS5G8dcD7NqDBOVDNP/webhook-trigger/oq0gjQIEarFwi6mXrGmK';
+var svPartialSent = false, svSubmitted = false;
+function svFirePartial(step) {
+  try {
+    if (svPartialSent || svSubmitted || /[?&](qa|jtest)=1/.test(location.search)) return;
+    var g = function (id) { var el = document.getElementById(id); return el ? (el.value || '').trim() : ''; };
+    var email = g('svEmail'), phone = g('svPhone'), digits = phone.replace(/\D/g, '');
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) && digits.length < 10) return;
+    svPartialSent = true;
+    var q = new URLSearchParams(location.search);
+    var body = {
+      lead_stage: 'partial', partial_step: step || 'contact-info',
+      first_name: g('svFirst'), last_name: g('svLast'), full_name: (g('svFirst') + ' ' + g('svLast')).trim(),
+      email: email, phone: phone, business_name: g('svBiz'), market: g('svCity'),
+      trade: sv.trade, business_size: sv.size, annual_revenue: sv.revenue,
+      source: 'morejobcalls.com', page_url: location.href, submitted_at: new Date().toISOString(),
+      timezone: (Intl.DateTimeFormat().resolvedOptions().timeZone || ''),
+      utm_source: q.get('utm_source') || '', utm_medium: q.get('utm_medium') || '', utm_campaign: q.get('utm_campaign') || '',
+      utm_content: q.get('utm_content') || '', utm_term: q.get('utm_term') || '', fbclid: q.get('fbclid') || ''
+    };
+    try { if (window.mjcJourney) Object.assign(body, mjcJourney.leadFields()); } catch (e) {}
+    fetch(SV_PARTIAL_WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify(body) }).catch(function(){});
+  } catch (e) {}
+}
+// Anyone who typed contact details into the survey itself and then leaves: send what we have.
+window.addEventListener('pagehide', function () { svFirePartial('left-page'); });
 
 // ── DATA ────────────────────────────────────────────
 var sv = { trade:'', size:'', revenue:'', challenge:'', timing:'' };
@@ -150,6 +180,7 @@ function svEventId() {
   return 'mjc-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
 }
 function svSubmit() {
+  svSubmitted = true;
   var payload = {
     trade:          sv.trade,
     business_size:  sv.size,
@@ -349,6 +380,7 @@ function openSurveyModal(e) {
   document.body.style.overflow = 'hidden';
 }
 function closeSurveyModal() {
+  svFirePartial('closed-survey');
   document.getElementById('surveyModal').style.display = 'none';
   document.body.style.overflow = '';
 }
@@ -368,6 +400,7 @@ function svPrefillOpen(e, which) {
   document.getElementById('svPhone').value = (document.getElementById(p + 'Phone').value || '').trim();
   openSurveyModal();
   svCheck4();
+  svFirePartial(which === 'final' ? 'footer-form' : 'hero-form');
   return false;
 }
 (function () {
@@ -396,6 +429,7 @@ function svPrefillOpen(e, which) {
     try { if (window.mjcJourney) mjcJourney.track('cta_click', { label: 'lead-card ' + location.pathname }); } catch (x) {}
     openSurveyModal();
     svCheck4();
+    svFirePartial('lead-card');
   }, true);
   // Every CTA that points at the apply funnel root opens the survey instead.
   // Leaves /terms, /confirmation, /scheduled and any other apply.morejobcalls.com path alone.
