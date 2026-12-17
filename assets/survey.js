@@ -167,6 +167,7 @@ function svSubmit() {
     event_id:       svEventId(),
     page_url:       location.href
   };
+  payload.ab_variants = JSON.stringify(window.MJC_AB || {}); // A/B arms seen (assets/ab.js)
   // Journey Ledger (2026-09-14): first/last touch + visitor id ride along; submit event keyed by event_id.
   try { if (window.mjcJourney) { Object.assign(payload, mjcJourney.leadFields()); mjcJourney.track('submit', { lead_ref: payload.event_id, label: (location.pathname === '/' ? 'homepage survey' : 'site survey ' + location.pathname), value: payload.annual_revenue || '' }); } } catch (e) {}
 
