@@ -437,7 +437,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 .dash .row.won i{color:var(--gold)}
 .op{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border-radius:999px;background:rgba(199,150,63,.12);border:1px solid rgba(199,150,63,.35);color:#f3e6cc;font-size:11.5px;font-weight:600;opacity:0;transition:opacity .5s}
 .op.on{opacity:1}
-.op .av{width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--charcoal);display:grid;place-items:center;font-weight:800;font-size:11px}
+.op .av{width:22px;height:22px;border-radius:50%;object-fit:cover;border:1px solid var(--gold);display:block}
 .op .ping{width:7px;height:7px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:ping 1.8s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 .meter{position:absolute;left:14px;bottom:14px;font-size:11px;color:rgba(255,255,255,.6);line-height:1.5}
@@ -621,7 +621,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
         <div class="lab side" data-s="4" id="labFU">Text + email follow-up</div>
         <div class="lab" data-s="5" id="labCal">Your calendar</div>
         <div class="lab side" data-s="6" id="labLoop">Closed job → the ad that made it</div>
-        <div class="op" id="op"><span class="av">S</span>Your operator · watching live <span class="ping"></span></div>
+        <div class="op" id="op"><img class="av" src="/assets/team/spencer-operator.webp" width="22" height="22" alt="Spencer Wright">Your operator · watching live <span class="ping"></span></div>
         <div class="meter" id="meter"><span>What lands on your calendar</span><div class="bar"><i id="mQ" style="width:0%"></i></div><div class="leg"><span>Serious buyers</span><span>Junk</span></div></div>
         <div class="illus">Illustration</div>
         <div class="dash" id="dash"><b>Booked → source ad</b><div id="dashRows"></div></div>
@@ -635,8 +635,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
         </div>
         <div class="card" data-i="1">
           <span class="k">Component 1</span><span class="tag">Strategy + Targeting</span>
-          <h3>Aimed at your best jobs</h3>
-          <p>We interview you to understand exactly who you want to attract, and exactly who you want to repel. Targeting gets tuned to your best zip codes, your best project types, and the job values you actually want.</p>
+          <h3>Ads built for your best jobs</h3>
+          <p>We interview you to understand exactly who you want to attract, and exactly who you want to repel. Targeting gets tuned to your best zip codes, your best project types, and the job values you actually want. Then the creative engine keeps fresh video in front of them.</p>
         </div>
         <div class="card" data-i="2">
           <span class="k">Component 2</span><span class="tag">The Creative Engine</span>
@@ -646,13 +646,14 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
         </div>
         <div class="card" data-i="3">
           <span class="k">Component 3</span><span class="tag">Application → Booking</span>
-          <h3>The friction is the feature</h3>
-          <p>Project type, budget, timing, decision-maker. Nobody finishes seven steps unless they're serious about a project. Landing page → application → calendar → confirmation.</p>
+          <h3>Qualified before it touches your calendar</h3>
+          <p>7-step application. The friction is the feature. Nobody finishes seven steps unless they're serious about a project. Project type, budget, timing, decision-maker.</p>
+          <div class="proof"><b>Landing page → application → calendar → confirmation</b></div>
         </div>
         <div class="card" data-i="4">
           <span class="k">Component 4</span><span class="tag">Follow-up + Capture</span>
           <h3>Nobody slips through the cracks</h3>
-          <p>If they opt in and stall, text and email work to get them booked. Once they book, the warm-up sequence does the pre-selling, so they feel like they know you before you pull in the driveway. Your team stops chasing ghosts.</p>
+          <p>Text + email follow-up for anyone who opts in and doesn't book. If they opt in and stall, automations work to get them booked. Once they book, the warm-up sequence does the pre-selling, so they feel like they know you before you pull in the driveway. Your team stops chasing ghosts.</p>
         </div>
         <div class="card" data-i="5">
           <span class="k">Component 5</span><span class="tag">Your CRM + Dashboard</span>
@@ -662,13 +663,13 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
         <div class="card" data-i="6">
           <span class="k">Component 6</span><span class="tag">The Testing Loop</span>
           <h3>The part nobody else does</h3>
-          <p>Every month: which jobs closed, what they were worth, which ad they came from. Winners get more budget, losers get cut. We test like a scientist, on a methodology, not a hunch. We optimize for closed revenue, not cheap clicks.</p>
-          <div class="proof">This is the answer to <b>"Why are you more expensive than the last guys?"</b></div>
+          <p>Every month: which jobs closed, what they were worth, which ad they came from. Winners get more budget, losers get cut. Then we test like a scientist, on a methodology, not a hunch. We optimize for closed revenue, not cheap clicks.</p>
+          <div class="proof"><b>Closed job → the ad that produced it</b>This is the answer to <b>"Why are you more expensive than the last guys?"</b></div>
         </div>
         <div class="card" data-i="7">
-          <span class="k">Component 7</span><span class="tag">Who runs it</span>
+          <span class="k">Component 7 · Operator-led, not junior-led</span><span class="tag">Who runs it</span>
           <h3>One throat to choke</h3>
-          <p>The person you talk to on the strategy call is the person running your account. Not a fresh grad with a checklist. Not an outsourced media buyer. When appointments dip, you know exactly who to text, and they already saw it in the dashboard before you did.</p>
+          <p>The person you talk to on the strategy call is the person running your account. You get a direct line, a Basecamp board, and ongoing calls. Not a fresh grad with a checklist. Not an outsourced media buyer. When appointments dip, you know exactly who to text, and they already saw it in the dashboard before you did.</p>
         </div>
         <div class="card finale" data-i="8">
           <span class="k">All seven, running together</span>
