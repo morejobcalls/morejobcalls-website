@@ -380,6 +380,11 @@ function svPrefillOpen(e, which) {
       m.addEventListener('click', function (e) { if (e.target === m) closeSurveyModal(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeSurveyModal(); });
     }
+    // Deep link (2026-12-17): ?survey=1 or #survey opens the survey on load, e.g. CTA buttons in the playbook Google Doc.
+    if (/[?&]survey=1(&|$)/.test(location.search) || location.hash === '#survey') {
+      try { if (window.mjcJourney) mjcJourney.track('cta_click', { label: 'survey deep link ' + location.pathname }); } catch (x) {}
+      openSurveyModal();
+    }
   });
   // On-page lead cards (form[data-survey-form]): prefill step 4 with name/email/phone, open the survey at step 1.
   document.addEventListener('submit', function (e) {
