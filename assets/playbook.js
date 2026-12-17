@@ -55,6 +55,7 @@ var PLAYBOOK_WEBHOOK_URL = 'https://services.leadconnectorhq.com/hooks/X6hS5G8dc
     }
     try { if (typeof window.fbq === 'function') fbq('trackCustom', 'PlaybookDownload', { content_name: 'job-calls-playbook' }); } catch (x) {}
     try { if (window.mjcJourney) mjcJourney.track('cta_click', { label: 'playbook-download ' + location.pathname }); } catch (x) {}
+    try { localStorage.setItem('mjc_pb_unlocked', '1'); } catch (x) {}  // opens /playbook/read/ on this device
     showSuccess();
   });
 })();
