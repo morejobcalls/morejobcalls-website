@@ -522,5 +522,32 @@ footer a{color:#cfcfcf;text-decoration:none}
   }
 })();
 </script>
+<script>
+(function(){
+  // US phone mask (2026-12-17): digits only, drops a leading 1/+1 (and any 0) as typed, max 10 digits, shows (555) 123-4567 as they type.
+  // NANP area codes start 2-9, so validate with /^[2-9]\d{9}$/ on the digits. See memory feedback_phone_input_strip_country_code.
+  if (window.__mjcPhoneMask) return; window.__mjcPhoneMask = true;
+  window.mjcPhoneDigits = function (v) { return String(v || '').replace(/\D/g, '').replace(/^[01]+/, '').slice(0, 10); }; // area codes never start with 0/1, so a typed or autofilled +1 drops before the cap
+  window.mjcPhoneValid = function (v) { return /^[2-9]\d{9}$/.test(mjcPhoneDigits(v)); };
+  function fmt(d) { return d.length < 4 ? (d.length ? '(' + d : '') : d.length < 7 ? '(' + d.slice(0,3) + ') ' + d.slice(3) : '(' + d.slice(0,3) + ') ' + d.slice(3,6) + '-' + d.slice(6); }
+  document.addEventListener('input', function (e) {
+    var el = e.target;
+    if (!el || el.type !== 'tel' || el.hasAttribute('data-no-mask')) return;
+    if (e.inputType === 'deleteContentBackward' && /[^\d]$/.test(el.value)) return; // let backspace pass over ) and -
+    var d = mjcPhoneDigits(el.value), out = fmt(d);
+    if (el.value !== out) el.value = out;
+    el.removeAttribute('maxlength'); el.setAttribute('inputmode', 'tel');
+    el.setCustomValidity(d.length === 10 && !/^[2-9]/.test(d) ? 'US area codes start with 2-9.' : '');
+  }, true);
+  document.addEventListener('blur', function (e) {
+    var el = e.target;
+    if (!el || el.type !== 'tel' || el.hasAttribute('data-no-mask') || !el.value) return;
+    var d = mjcPhoneDigits(el.value);
+    el.setCustomValidity(/^[2-9]\d{9}$/.test(d) ? '' : 'Enter a 10-digit US phone number.');
+    el.style.borderColor = /^[2-9]\d{9}$/.test(d) ? '' : '#c0392b';
+  }, true);
+  document.addEventListener('focus', function (e) { var el = e.target; if (el && el.type === 'tel') el.style.borderColor = ''; }, true);
+})();
+</script>
 </body>
 </html>
