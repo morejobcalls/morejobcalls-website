@@ -222,10 +222,12 @@ nav.main .wrap{display:flex;align-items:center;justify-content:space-between;hei
 /* stats band */
 .stats{background:var(--charcoal);color:#fff;padding:44px 0}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.stats div{padding:8px 20px;text-align:center;border-left:1px solid rgba(255,255,255,.14)}
-.stats div:first-child{border-left:none}
+.stats .wrap>div{padding:8px 20px;text-align:center;border-left:1px solid rgba(255,255,255,.14)}
+.stats .wrap>div:first-child{border-left:none}
 .stats .n{font-family:Poppins,sans-serif;font-size:40px;font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums}
 .stats .l{font-size:15px;font-weight:700;margin-top:6px;color:rgba(255,255,255,.9)}
+.stats .sub{grid-column:1/-1;margin:28px 0 0;padding:20px 20px 0;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font-size:14.5px;font-weight:600;color:rgba(255,255,255,.78)}
+.stats .sub b{color:#fff;font-weight:800}
 /* trust video */
 .trust h2{max-width:22ch;margin:0 auto 32px}
 .video{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 30px 70px -30px rgba(0,0,0,.5);border:3px solid var(--charcoal)}
@@ -368,7 +370,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 @media(max-width:960px){
   .hero .wrap,.steps .wrap,.guarantee .wrap,.final .wrap,.founder .wrap{grid-template-columns:1fr}
   .stats .wrap{grid-template-columns:1fr 1fr;row-gap:24px}
-  .stats div:nth-child(3){border-left:none}
+  .stats .wrap>div:nth-child(3){border-left:none}
   .pillars .wrap{grid-template-columns:1fr} .pillar.moss{grid-template-columns:1fr}
   .srow{grid-template-columns:1fr}
   .tgrid,.rgrid{grid-template-columns:1fr 1fr}
@@ -385,6 +387,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
   .tgrid,.rgrid,.qgrid{grid-template-columns:1fr}
   .receipts{columns:1}
   .stats .n{font-size:32px}
+  .stats .sub{margin-top:4px;gap:6px 18px;font-size:13.5px}
   footer .wrap{grid-template-columns:1fr}
   .pill{right:12px;bottom:12px}
 }
@@ -448,10 +451,11 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);paddin
 
 <!-- STATS -->
 <div class="stats"><div class="wrap">
-  <div><div class="n">100+</div><div class="l">Contractor accounts since 2024</div></div>
+  <div><div class="n">20,000+</div><div class="l">Exclusive appointments booked</div></div>
+  <div><div class="n">4,000+</div><div class="l">Jobs signed</div></div>
   <div><div class="n">$100M+</div><div class="l">In client-booked jobs</div></div>
-  <div><div class="n">$10M+</div><div class="l">Lifetime ad spend managed</div></div>
   <div><div class="n">3x</div><div class="l">Risk reversal: fee back + $2,000 + free work, in your contract</div></div>
+  <p class="sub"><span><b>100+</b> contractor businesses since 2024</span><span><b>$10M+</b> lifetime ad spend</span><span><b>25+</b> active builders</span><span>Clients in <b>16 states</b></span></p>
 </div></div>
 
 <!-- TRUST VIDEO -->
