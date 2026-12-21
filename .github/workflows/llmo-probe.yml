@@ -7,10 +7,12 @@ name: LLMO probe
 #   Engines run only if their secret is set: ANTHROPIC_API_KEY (Claude/Brave),
 #   GEMINI_API_KEY (Google), OPENAI_API_KEY (ChatGPT search), PERPLEXITY_API_KEY.
 #   ~$10 per engine per run.
+#   Then the FOOTPRINT probe (scripts/llmo_footprint.py): modifier / comparison / trust prompts.
 # Thursday 11:40 UTC: legacy 18-question probe (llmo_probe.py --grounded) for trend continuity (~$1).
 on:
   schedule:
-    - cron: "40 11 * * 1,4"
+    - cron: "40 11 * * 1"   # panel + footprint
+    - cron: "40 11 * * 4"   # legacy probe
   workflow_dispatch:
     inputs:
       mode:
@@ -27,7 +29,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,7 +39,9 @@ jobs:
         id: mode
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then m="${{ github.event.inputs.mode }}";
-          elif [ "$(date -u +%u)" = "1" ]; then m=panel; else m=legacy; fi
+          elif [ "${{ github.event.schedule }}" = "40 11 * * 1" ]; then m=panel; else m=legacy; fi
+          # Mode comes from WHICH cron fired. GitHub starts scheduled runs hours late, so reading the
+          # clock put every Monday run on Tuesday and the panel silently did not run 11-30 to 12-21.
           echo "mode=$m" >> "$GITHUB_OUTPUT"
       - name: Run
         env:
@@ -49,17 +53,26 @@ jobs:
           set -o pipefail
           if [ "${{ steps.mode.outputs.mode }}" = "panel" ]; then
             python3 scripts/llmo_panel.py | tee probe.txt
+            python3 scripts/llmo_footprint.py | tee -a probe.txt
           else
             python3 scripts/llmo_probe.py --grounded | tee probe.txt
           fi
       - name: Job summary
         run: |
           { echo '```'; tail -40 probe.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep raw footprint answers (private to the repo's Actions, not committed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: llmo-footprint-raw
+          path: scripts/llmo_footprint_raw/
+          if-no-files-found: ignore
+          retention-days: 90
       - name: Commit history
         run: |
           git config user.name "mjc-scoreboard"
           git config user.email "actions@users.noreply.github.com"
-          git add scripts/llmo_grounded_history.jsonl scripts/llmo_citations.json scripts/llmo_panel_history.jsonl scripts/llmo_panel_citations.json 2>/dev/null || true
+          git add scripts/llmo_grounded_history.jsonl scripts/llmo_citations.json scripts/llmo_panel_history.jsonl scripts/llmo_panel_citations.json scripts/llmo_footprint_history.jsonl scripts/llmo_footprint_latest.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           msg=$(grep -o 'MJC named [0-9.]*%\?[^·]*' probe.txt | head -3 | tr '\n' ' ')
           git commit -m "LLMO ${{ steps.mode.outputs.mode }} $(date -u +%F): ${msg}"
