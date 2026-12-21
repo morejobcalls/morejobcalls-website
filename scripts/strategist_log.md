@@ -1421,3 +1421,102 @@ Three things happened this week and all three point the same way.
 
 Content is no longer the thing in short supply: the pipeline unblocked, the gaps are covered, and the
 pages rank. What is in short supply is anyone else saying the name.
+
+---
+
+## 2026-12-21
+
+**Google scoreboard (snapshot 2026-12-17, 4 days old, within tolerance).** MJC beats both on 1 of 12
+core keywords, down from 2 on 12-11. Beats DBM 1, beats Slamdot 2, MJC in top 50 on 2 of 20 tracked
+keywords, top 10 on 1. Trend across the last eight runs: 1 → 1 → 0 → 0 → 2 → 4 → 2 → 1. Still 0 of
+the 7-of-12 win condition, and the two-runs-in-a-row rule means nothing in this series has ever
+counted as a move.
+
+**The 12-17 snapshot is a SERP artefact, not a ranking collapse, and the first-party data is what
+says so.** Top-50 count fell from 10 to 2 in one run because two pages vanished from every keyword
+at once: /learn/deck-builder-marketing-companies-compared/ (was holding #5, #6, #8, #9) and
+/trades/deck-builder-marketing/ (was holding four more). A simultaneous disappearance of two pages
+across nine keywords is a crawl or a serving artefact, not nine independent losses. Search Console
+disagrees with the tracker and Search Console wins: the comparison page is still indexed and still
+serving at average position 23.2 on 736 impressions, the trades page at 32.6 on 348. Neither is
+deindexed, neither is penalised, nothing needs fixing. Treat the 12-17 row as noise and wait for the
+next two runs before reading anything into it. The 12-15 rank-tracker run failed outright; the 12-17
+run succeeded, so Apify quota is not the problem this time. The Monday 12-21 run had not fired by
+12:09 UTC.
+
+**Search Console (28 days to 12-15, pulled 12-18).** 45 clicks on 13,091 impressions, against 40
+clicks on 13,510 the week before. Clicks up 5, impressions down 419, sitewide CTR 0.34%. The shape
+of the week: /learn/lead-generation-companies-for-contractors/ +512 impressions (now the site's
+biggest page at 2,683, still zero clicks at position 33.4), /contractor-seo-agency/ +363 (1,129
+impressions, 2 clicks, position 16.7, the best-placed large page on the site),
+/learn/marketing-for-window-and-door-companies/ −989 off a very high base. Every one of the top five
+pages by impressions sits between position 25 and 33.
+
+**Organic funnel (last 7 / last 28).** 17 visitors from search and AI, 4 CTA clicks, 3 reached apply,
+3 booked in the last 7 days; 66 visitors, 8 CTA clicks, 9 reached apply, 3 booked in the last 28.
+All three bookings in the 28-day window landed inside the last 7 days. Attribution is influence, not
+sole cause: a visitor counts if they came from search or AI at any point before booking, so these
+three are not proof that organic alone produced them. Top organic landing pages are the homepage (8
+of 17) and /about/ (3), i.e. brand and bottom-of-funnel, not the ranking content.
+
+**AI answers (grounded probe 2026-12-17).** MJC named in 2 of 18, hire-intent 2 of 13, MJC URL cited
+4 times. Prior runs: 2/18 on 12-15, 0/18 on 12-11, 1/18 on 12-08, 2/18 on 12-04. Named twice in two
+consecutive runs clears the two-run bar, so 2/18 is real and 0/18 was the outlier — but the level has
+been flat between 0 and 2 for seven weeks. Citations of MJC URLs rose 1 → 3 → 4 across three runs,
+which is the only series in either scoreboard trending in one direction. Both named answers were the
+same two questions as last run: "Who guarantees leads or appointments for contractors?" and "Facebook
+ads agency for deck builders that guarantees appointments". The guarantee wording is the only thing
+AI engines currently reach for MJC on.
+
+**Citation panel (118 URLs, classified).** Overwhelmingly (a) single-agency service pages. Most-cited
+single page is Footbridge Media's deck page at 5. Of note: the DesignRush profile of the Google rival
+was cited twice, so a directory already in this file is actively feeding a rival's name into AI
+answers while MJC's own DesignRush activation sits blocked on their reciprocal-link condition. Seven
+(b) pages not already in the pipeline were verified live and added, tagged "listicle inclusion
+(AI-cited 2026-12-17)": Beltstack (fence/deck, the only neutral review-site publisher in the set),
+Handoff (contractor software, no competing-agency conflict, promises 11 entries and profiles 5),
+Comrade Digital and Zio Advertising (both agency-authored but both publish a real editorial email),
+Indexed (freshest Angi-alternatives page, buyer-intake contact only), and Abstrakt and Wildnet logged
+low-priority because both rank themselves #1 on their own lists. One question cluster had no
+third-party page to join at all — "best marketing agency for fence companies" cited nine pages and
+every one is a single agency's own service page — so a fence model-comparison page went to the idea
+list instead.
+
+**Rivals: quiet, and shrinking.** DBM's four sitemaps carry 280 URLs against 281 last week: zero new,
+one removed (/events/). It has published nothing since the 2026-09-14 baseline, 98 days. Slamdot's
+deck/decking/contractor slice is unchanged at 9. Top-10 scan for "deck builder marketing" and
+"marketing for deck builders" shows the same cast as prior weeks — Footbridge Media, Socius,
+ClicksGeek, the DesignRush profile — plus girardmedia.com, which is new to the top 10 this week.
+
+**Footer credits: 7 of 37 live, zero regressions, no movement in a week.** The 25 domains recorded
+absent this sweep now sit behind a Cloudflare interstitial that returns a challenge page instead of
+site HTML, so their footers cannot be read remotely at all; none was ever verified live, so they stay
+pending rather than becoming regressions.
+
+**Shipped this week.** Heavy conversion work on the site — the Job Calls Playbook web reader with a
+soft gate, a two-screen strategy-session survey, partial lead capture, ZIP-first availability check
+with live city/state, phone masking, organic bookings routed to a dedicated booked page, and an
+About-page rebuild carrying the Clutch rating. Three improver passes (roofing leads, window
+replacement leads, client names stripped off five case-study pages). One new page published, row 45
+/learn/roofing-ads/, on 12-15. New pages in the last 7 days: 5 against a cap of 3, so the gate is
+over cap. 73 of 129 pages still fail the gate, mostly on voice and the retired money-back guarantee.
+
+**Measured this week.** /trades/landscaping-leads/, changed 11-09, measure date 12-21. Verdict: half.
+Page impressions grew from a handful of queries to 137 with the page's first click, and it picked up
+three new queries it did not rank for before ("landscape contractor leads" 18 impressions,
+"landscaping lead costs" 14, "average cost per lead for landscaping" 9). But the query the pass was
+written for, "exclusive landscaping leads", went 13.1 → 14.4 — no movement, and still no click. Same
+pattern as the roofing and window re-measures: the page earns more impressions, the head term does
+not cross into the top 10.
+
+**Binding constraint: authority and mentions.** This is now the fourth consecutive week the evidence
+has pointed the same way, and the on-page lever is spent. Position moves reliably when a page is
+rewritten — 11 places, 10 places, 21 places on head terms across the last three re-measures — and it
+has produced 45 clicks on 13,091 impressions, because almost every improved page lands between
+position 23 and 33, which is page three. The site has exactly three pages inside position 15. Nothing
+on-page gets a page-three page into the top 10; links and mentions from other domains do. The same
+constraint binds the AI scoreboard, and the citation panel is the proof: 118 cited URLs, and MJC
+appears on 4 of them, all its own. AI answers are assembled from pages that already rank, so a brand
+nobody else writes about cannot be named by an engine that only reads other people's pages. The two
+cheapest moves against it are both sitting idle — 30 client sites MJC already runs that carry no
+footer credit, and the Clutch review asks that feed the directories these answers quote.

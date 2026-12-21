@@ -1,258 +1,258 @@
 {
-  "snippet": "Marketing by <a href=\"TARGET\" target=\"_blank\" rel=\"nofollow noopener\">MoreJobCalls.com</a>",
-  "rule": "anchor text always exactly MoreJobCalls.com; rel=nofollow REQUIRED (Google spam policy lists widely distributed footer links as link spam unless qualified with nofollow/sponsored); visible plain HTML in the served page; status becomes live only when curl of the live page shows the href. Full SOP: Marketing/4. Website/morejobcalls-seo/Client Footer Credit SOP.md",
-  "sites": [
-    {
-      "domain": "abbey-fence.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/fence-company-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "alldeckedoutbuilds.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) — credit cannot be deployed until the site is back up"
-    },
-    {
-      "domain": "apdecks.com",
-      "platform": "wordpress-flywheel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "live",
-      "note": "verified live 2026-09-28; Elementor footer template #1535, text widget next to the copyright line",
-      "verified": "2026-12-14"
-    },
-    {
-      "domain": "athensdeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "bendfenceanddecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/fence-company-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "bhamdeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "bivianomodularbuilders.com",
-      "platform": "github-pages",
-      "target": "https://morejobcalls.com/",
-      "status": "live",
-      "verified": "2026-12-14",
-      "rel": "nofollow noopener",
-      "note": "verified live 2026-09-28, 45 pages; 404/feedback/your-ads have no copyright line"
-    },
-    {
-      "domain": "bobtbuilderdecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) — credit cannot be deployed until the site is back up"
-    },
-    {
-      "domain": "deavilledeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "deckdynastypros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "deckoutyourhomebuilds.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) — credit cannot be deployed until the site is back up"
-    },
-    {
-      "domain": "deckssncompany.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "dynamicdeckfl.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "getallprodecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: page contains the string 'morejobcalls' but only as the app.morejobcalls.com GHL subdomain inside page JSON — that is not a footer credit; still pending"
-    },
-    {
-      "domain": "gocommunityfirst.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "highlinedeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "jbk-industriesllcs.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "jdsbeyondcarpentryy.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "lonestardeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "miamideckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "morsebuilder.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "mrpatiocoverdecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/patio-cover-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) — credit cannot be deployed until the site is back up"
-    },
-    {
-      "domain": "naileditdecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: page contains the string 'morejobcalls' but only as the app.morejobcalls.com GHL subdomain inside page JSON — that is not a footer credit; still pending"
-    },
-    {
-      "domain": "oasiscustomdecks.com",
-      "platform": "github-pages",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "live",
-      "verified": "2026-12-14",
-      "rel": "nofollow noopener",
-      "note": "verified live 2026-09-28 on apex + oasis-website-s94.pages.dev, 23 pages"
-    },
-    {
-      "domain": "paynterconstruction.com",
-      "platform": "github-pages",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "live",
-      "note": "verified live 2026-09-28, 4 pages (repo: 05 - Landing Pages/paynter-website)",
-      "verified": "2026-12-14"
-    },
-    {
-      "domain": "paynterconstructions.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "sidingatlantadecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/siding-leads/",
-      "status": "pending-va",
-      "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) — credit cannot be deployed until the site is back up"
-    },
-    {
-      "domain": "simplelivingcontractor.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "sonomadeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "thewindowprofessor-decks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "thewindowprofessor.pro",
-      "platform": "github-pages",
-      "target": "https://morejobcalls.com/trades/window-replacement-leads/",
-      "status": "live",
-      "note": "verified live 2026-09-28, 15 of 15 pages; pricing-event paid LP intentionally excluded",
-      "verified": "2026-12-14"
-    },
-    {
-      "domain": "throldahldeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "trinitydecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va",
-      "note": "2026-11-30: page contains the string 'morejobcalls' but only as the app.morejobcalls.com GHL subdomain inside page JSON — that is not a footer credit; still pending"
-    },
-    {
-      "domain": "tysdeckpros.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "westernrockiesdecks.com",
-      "platform": "ghl-funnel",
-      "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
-      "status": "pending-va"
-    },
-    {
-      "domain": "www.bivianocontracting.com",
-      "platform": "github-pages",
-      "target": "https://morejobcalls.com/",
-      "status": "live",
-      "verified": "2026-12-14",
-      "rel": "nofollow noopener",
-      "note": "verified live 2026-09-28, 20 pages"
-    },
-    {
-      "domain": "www.mrpatiocover.com",
-      "platform": "cf-pages",
-      "target": "https://morejobcalls.com/trades/patio-cover-marketing/",
-      "status": "live",
-      "verified": "2026-12-14",
-      "rel": "nofollow noopener",
-      "note": "verified live 2026-09-28, 40 pages; paid LPs google-estimate + meta-offer intentionally credit-free; /archive/ still public until next deploy via _dev/ship-lp.sh"
-    }
-  ],
-  "last_verified": "2026-12-14",
-  "verification": "2026-12-14 sweep of all 37 domains (curl, follow redirects, 20s, browser UA, apex then www, looking for an <a href=\"https://morejobcalls.com...\"> whose anchor text contains MoreJobCalls.com): **7 live, 30 not carrying the credit, 0 regressions.** Live and re-verified today: apdecks.com, bivianomodularbuilders.com, oasiscustomdecks.com, paynterconstruction.com, thewindowprofessor.pro, www.bivianocontracting.com, www.mrpatiocover.com.",
-  "last_verified_run": "2026-12-14",
-  "last_verified_result": "7 of 37 live (unchanged since 2026-09-28 — now 77 days at 7/37); no regressions, every live href still points at its assigned trade page. 30 still pending-va. Three GHL-funnel domains (getallprodecks.com, naileditdecks.com, trinitydecks.com) return the string morejobcalls.com in the served HTML, but it is the app.morejobcalls.com form-config JSON inside the GHL page payload, not a credit link — they stay pending-va."
+ "snippet": "Marketing by <a href=\"TARGET\" target=\"_blank\" rel=\"nofollow noopener\">MoreJobCalls.com</a>",
+ "rule": "anchor text always exactly MoreJobCalls.com; rel=nofollow REQUIRED (Google spam policy lists widely distributed footer links as link spam unless qualified with nofollow/sponsored); visible plain HTML in the served page; status becomes live only when curl of the live page shows the href. Full SOP: Marketing/4. Website/morejobcalls-seo/Client Footer Credit SOP.md",
+ "sites": [
+  {
+   "domain": "abbey-fence.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/fence-company-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "alldeckedoutbuilds.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) \u2014 credit cannot be deployed until the site is back up"
+  },
+  {
+   "domain": "apdecks.com",
+   "platform": "wordpress-flywheel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "live",
+   "note": "verified live 2026-09-28; Elementor footer template #1535, text widget next to the copyright line",
+   "verified": "2026-12-21"
+  },
+  {
+   "domain": "athensdeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "bendfenceanddecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/fence-company-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "bhamdeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "bivianomodularbuilders.com",
+   "platform": "github-pages",
+   "target": "https://morejobcalls.com/",
+   "status": "live",
+   "verified": "2026-12-21",
+   "rel": "nofollow noopener",
+   "note": "verified live 2026-09-28, 45 pages; 404/feedback/your-ads have no copyright line"
+  },
+  {
+   "domain": "bobtbuilderdecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) \u2014 credit cannot be deployed until the site is back up"
+  },
+  {
+   "domain": "deavilledeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "deckdynastypros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "deckoutyourhomebuilds.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) \u2014 credit cannot be deployed until the site is back up"
+  },
+  {
+   "domain": "deckssncompany.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "dynamicdeckfl.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "getallprodecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: page contains the string 'morejobcalls' but only as the app.morejobcalls.com GHL subdomain inside page JSON \u2014 that is not a footer credit; still pending"
+  },
+  {
+   "domain": "gocommunityfirst.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "highlinedeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "jbk-industriesllcs.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "jdsbeyondcarpentryy.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "lonestardeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "miamideckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "morsebuilder.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "mrpatiocoverdecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/patio-cover-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) \u2014 credit cannot be deployed until the site is back up"
+  },
+  {
+   "domain": "naileditdecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: page contains the string 'morejobcalls' but only as the app.morejobcalls.com GHL subdomain inside page JSON \u2014 that is not a footer credit; still pending"
+  },
+  {
+   "domain": "oasiscustomdecks.com",
+   "platform": "github-pages",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "live",
+   "verified": "2026-12-21",
+   "rel": "nofollow noopener",
+   "note": "verified live 2026-09-28 on apex + oasis-website-s94.pages.dev, 23 pages"
+  },
+  {
+   "domain": "paynterconstruction.com",
+   "platform": "github-pages",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "live",
+   "note": "verified live 2026-09-28, 4 pages (repo: 05 - Landing Pages/paynter-website)",
+   "verified": "2026-12-21"
+  },
+  {
+   "domain": "paynterconstructions.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "sidingatlantadecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/siding-leads/",
+   "status": "pending-va",
+   "note": "2026-11-30: homepage still returns no response on https (fifth consecutive check for some) \u2014 credit cannot be deployed until the site is back up"
+  },
+  {
+   "domain": "simplelivingcontractor.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "sonomadeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "thewindowprofessor-decks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "thewindowprofessor.pro",
+   "platform": "github-pages",
+   "target": "https://morejobcalls.com/trades/window-replacement-leads/",
+   "status": "live",
+   "note": "verified live 2026-09-28, 15 of 15 pages; pricing-event paid LP intentionally excluded",
+   "verified": "2026-12-21"
+  },
+  {
+   "domain": "throldahldeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "trinitydecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va",
+   "note": "2026-11-30: page contains the string 'morejobcalls' but only as the app.morejobcalls.com GHL subdomain inside page JSON \u2014 that is not a footer credit; still pending"
+  },
+  {
+   "domain": "tysdeckpros.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "westernrockiesdecks.com",
+   "platform": "ghl-funnel",
+   "target": "https://morejobcalls.com/trades/deck-builder-marketing/",
+   "status": "pending-va"
+  },
+  {
+   "domain": "www.bivianocontracting.com",
+   "platform": "github-pages",
+   "target": "https://morejobcalls.com/",
+   "status": "live",
+   "verified": "2026-12-21",
+   "rel": "nofollow noopener",
+   "note": "verified live 2026-09-28, 20 pages"
+  },
+  {
+   "domain": "www.mrpatiocover.com",
+   "platform": "cf-pages",
+   "target": "https://morejobcalls.com/trades/patio-cover-marketing/",
+   "status": "live",
+   "verified": "2026-12-21",
+   "rel": "nofollow noopener",
+   "note": "verified live 2026-09-28, 40 pages; paid LPs google-estimate + meta-offer intentionally credit-free; /archive/ still public until next deploy via _dev/ship-lp.sh"
+  }
+ ],
+ "last_verified": "2026-12-21",
+ "verification": "2026-12-21 sweep of all 37 domains (curl, follow redirects, 20s, browser UA, looking for an <a href=\"https://morejobcalls.com...\"> whose anchor text is MoreJobCalls.com): **7 live, 30 not carrying the credit, 0 regressions** \u2014 identical to the 2026-12-14 sweep, no movement in a week. Live and re-verified today: apdecks.com, bivianomodularbuilders.com, oasiscustomdecks.com, paynterconstruction.com, thewindowprofessor.pro, www.bivianocontracting.com, www.mrpatiocover.com. Note on the 30: 25 of them now sit behind a Cloudflare interstitial that returns a ~5KB 'Just a moment...' challenge page to curl rather than the site HTML, so this sweep cannot read their footers at all \u2014 those are recorded as still pending-va (their prior state), NOT as regressions, and none of them was ever verified live. 5 more (alldeckedoutbuilds.com, bobtbuilderdecks.com, deckoutyourhomebuilds.com, mrpatiocoverdecks.com, sidingatlantadecks.com) returned no response on https at all, which for some is now the sixth consecutive check. Deploying the pending credits is a Spencer/VA task inside each GHL funnel, not something this sweep can do or confirm remotely while Cloudflare is in front of them.",
+ "last_verified_run": "2026-12-14",
+ "last_verified_result": "7 of 37 live (unchanged since 2026-09-28 \u2014 now 77 days at 7/37); no regressions, every live href still points at its assigned trade page. 30 still pending-va. Three GHL-funnel domains (getallprodecks.com, naileditdecks.com, trinitydecks.com) return the string morejobcalls.com in the served HTML, but it is the app.morejobcalls.com form-config JSON inside the GHL page payload, not a credit link \u2014 they stay pending-va."
 }
