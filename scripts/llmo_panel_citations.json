@@ -1,105 +1,207 @@
 {
- "date": "2026-11-23",
+ "date": "2026-12-21",
  "by_engine": {
   "claude": [
    [
-    "hookagency.com",
-    22.2
+    "footbridgemedia.com",
+    23.1
    ],
    [
-    "footbridgemedia.com",
+    "hookagency.com",
     20.4
    ],
    [
+    "sociusmarketing.com",
+    18.5
+   ],
+   [
     "morejobcalls.com",
-    17.6
-   ],
-   [
-    "7ten.marketing",
-    13.9
-   ],
-   [
-    "contractorgorilla.com",
-    13.9
+    16.7
    ],
    [
     "clicksgeek.com",
-    13.9
+    15.7
    ],
    [
     "housecallpro.com",
-    13.9
+    15.7
    ],
    [
-    "minyona.com",
-    13.0
-   ],
-   [
-    "deckfencemarketers.com",
-    11.1
-   ],
-   [
-    "sociusmarketing.com",
-    10.2
-   ],
-   [
-    "buildauthority.com",
-    10.2
-   ],
-   [
-    "comradeweb.com",
-    10.2
-   ],
-   [
-    "homeservicedirect.net",
-    10.2
+    "contractorgorilla.com",
+    14.8
    ],
    [
     "deckbuildermarketers.com",
-    9.3
-   ],
-   [
-    "serviceallies.com",
-    9.3
-   ],
-   [
-    "kmm-agency.com",
-    9.3
-   ],
-   [
-    "designrush.com",
-    8.3
-   ],
-   [
-    "surfsideppc.com",
-    8.3
-   ],
-   [
-    "hearth.marketing",
-    7.4
-   ],
-   [
-    "marketingfordeckbuilders.com",
-    7.4
-   ],
-   [
-    "linkedin.com",
-    7.4
+    13.9
    ],
    [
     "builtrightdigital.com",
-    6.5
+    13.0
+   ],
+   [
+    "designrush.com",
+    11.1
    ],
    [
     "midasmediafirm.com",
+    11.1
+   ],
+   [
+    "comradeweb.com",
+    11.1
+   ],
+   [
+    "deckfencemarketers.com",
+    10.2
+   ],
+   [
+    "serviceallies.com",
+    10.2
+   ],
+   [
+    "7ten.marketing",
+    9.3
+   ],
+   [
+    "adaptdigitalsolutions.com",
+    9.3
+   ],
+   [
+    "hardscapemarketingcrew.com",
+    8.3
+   ],
+   [
+    "buildauthority.com",
+    7.4
+   ],
+   [
+    "contractorleadpartners.com",
     6.5
    ],
    [
-    "tmgusa.com",
+    "smartercontractor.ai",
+    6.5
+   ],
+   [
+    "zioadvertising.com",
     6.5
    ],
    [
     "regamarketing.com",
+    6.5
+   ],
+   [
+    "kmm-agency.com",
+    6.5
+   ],
+   [
+    "abstraktmg.com",
+    5.6
+   ],
+   [
+    "thriveagency.com",
+    5.6
+   ]
+  ],
+  "gemini": [
+   [
+    "hardscapemarketingcrew.com",
+    34.3
+   ],
+   [
+    "morejobcalls.com",
+    34.3
+   ],
+   [
+    "ivsgroupdigital.com",
+    29.6
+   ],
+   [
+    "youtube.com",
+    29.6
+   ],
+   [
+    "deckfencemarketers.com",
+    28.7
+   ],
+   [
+    "minyona.com",
+    27.8
+   ],
+   [
+    "tmgusa.com",
+    23.1
+   ],
+   [
+    "builtrightdigital.com",
+    20.4
+   ],
+   [
+    "serviceallies.com",
+    20.4
+   ],
+   [
+    "itzdigital.co",
+    13.9
+   ],
+   [
+    "agileandco.com",
+    12.0
+   ],
+   [
+    "estatehub.io",
+    11.1
+   ],
+   [
+    "deckbuildermarketers.com",
+    11.1
+   ],
+   [
+    "surfsideppc.com",
+    10.2
+   ],
+   [
+    "localmarketingbuddy.com",
+    10.2
+   ],
+   [
+    "kmm-agency.com",
+    8.3
+   ],
+   [
+    "houzz.com",
+    8.3
+   ],
+   [
+    "magnetmediaagency.com",
+    7.4
+   ],
+   [
+    "leadgenjay.com",
+    7.4
+   ],
+   [
+    "canopygrowthsystems.com",
+    7.4
+   ],
+   [
+    "reddit.com",
+    7.4
+   ],
+   [
+    "builderprime.com",
+    7.4
+   ],
+   [
+    "baadigi.com",
+    7.4
+   ],
+   [
+    "deckorators.com",
+    7.4
+   ],
+   [
+    "skillmammoth.com",
     6.5
    ]
   ]
