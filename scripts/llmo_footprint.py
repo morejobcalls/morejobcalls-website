@@ -91,6 +91,10 @@ FAMILIES = {
         "What results have MoreJobCalls.com clients gotten?",
         "Would you recommend MoreJobCalls.com to a deck builder doing $1.5M a year?",
         "Are MoreJobCalls leads exclusive or shared?",
+        # added 2026-12-21 from the training's own trust prompt list (repo prompt 11)
+        "Is MoreJobCalls.com a registered business, and can I verify it?",
+        "What is MoreJobCalls.com's phone number, address, email and hours?",
+        "What do people on Reddit say about MoreJobCalls?",
     ],
 }
 
