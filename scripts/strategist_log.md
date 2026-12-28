@@ -1520,3 +1520,93 @@ appears on 4 of them, all its own. AI answers are assembled from pages that alre
 nobody else writes about cannot be named by an engine that only reads other people's pages. The two
 cheapest moves against it are both sitting idle — 30 client sites MJC already runs that carry no
 footer credit, and the Clutch review asks that feed the directories these answers quote.
+
+## 2026-12-28 · Weekly strategist
+
+**Google scoreboard (2026-12-24, 4 days old; Monday's run had not fired at pass time).**
+Beats both 3/12, beats DBM 3, beats Slamdot 7, top-50 7, top-10 2. The 3/12 has now held two runs
+in a row (12-21 and 12-24), so the recovery off the 12-17 crater (1/12, 2 in the top 50) is real by
+the two-run rule. It is a recovery, not a new high: 12-08 was 4/12 with 10 in the top 50. The
+one keyword-level move that passes the two-run test is "deck builder leads", 20 → 10 → 7 across
+three consecutive snapshots, now the second of only two top-10 placements. Everything else swung:
+nine of the twelve core keywords had MJC appear or vanish entirely between 12-11 and 12-24, including
+"fence company marketing" at 6 then 36 and "deck builder lead generation" at 2 then 21. That
+flicker pattern is itself the finding — see the constraint below.
+
+**Search Console (pulled 2026-12-24, window 11-24 to 12-21, vs the 12-17 pull).**
+Clicks 50, up from 42. Impressions 14,119, up from 13,282. Both directions positive and the clicks
+rise (+19%) is steeper than the impressions rise (+6%), which is the healthier shape of the two.
+First-party data and the rank tracker disagree this week, and the first-party data wins: the site is
+gaining, the SERP snapshots are noise around a slow climb.
+
+**Organic funnel and bookings: NOT CONNECTED.** reports/organic.json carries an error, "HTTP 402:
+tracker function not reachable", so there are no visitor, CTA-click, application or booking numbers
+this week. Second week in a row the funnel has been dark. Nothing can be said about whether search
+and AI visitors are booking.
+
+**AI answers (2026-12-24).** MJC named 2/18, hire-intent 2/13, MJC URLs cited 3. Flat against both
+12-17 (2/18) and 12-15 (2/18) — three runs at the same number, so this is a stable floor rather
+than a move in either direction. The two named questions are the same two as a fortnight ago: "What
+is the best marketing company for deck builders?" and "Facebook ads agency for deck builders that
+guarantees appointments". The second of those has now named MJC on four separate runs, which makes
+the paid-social-with-a-guarantee axis the single most reliable AI lane the brand owns.
+
+**Citation panel: 112 URLs, fully classified, and ZERO new listicle rows added.** This is the honest
+count, not a shortfall. Every URL in the 12-24 snapshot is one of: (a) a competitor agency service
+page, (b) a page already in authority_pipeline.md (89 AI-cited rows are already there), or (c) a
+marketplace, a software vendor's own blog or a publisher's self-ranked post with no roster to join.
+Four genuinely new candidates were worked and three were rejected on inspection: Smarter Contractor's
+"9 best lead generation companies" ranks itself at #1 and its other eight entries are marketplaces
+and ad platforms, not agencies, with no inclusion path; Executive Stride's contractor-leads vault
+page compares seven lead *channels* and names only its own products; LeadCapture.io's Angi
+alternatives page is a vendor funnel pitch listing marketplaces. The fourth, a fencing-agency
+comparison page cited for the fence question, sits behind a Vercel bot checkpoint and returned 429 on
+three attempts from two different fetchers, so it could not be confirmed live and was deliberately
+NOT added unverified — it is logged here so the Prospector can retry it from a different route.
+No new-page ideas were added either, and that is also deliberate: every thin cluster in this
+snapshot either already has a page live (the cost-per-lead cluster is covered by
+/learn/contractor-cost-per-lead-by-channel/ and /learn/contractor-cost-per-lead-by-trade/, which
+exist and are simply not ranking) or already has an idea queued from a previous pass.
+
+**Rivals.** One new DBM URL in four sitemaps: a 2027-planning workshop replay lead magnet, title
+"2027 Marketing Plan for Deck Builders: Free Workshop", targeting the 2027-planning query family.
+It is a gated video with a strategy-call CTA, not a ranking asset, and MJC needs no answer to it.
+Slamdot: nothing new, 9 matching URLs unchanged. Nothing was removed on either side. The two
+tracked searches turned up one pattern worth flagging to the Prospector rather than acting on here:
+five radio-station domains in the Townsquare Media network now carry an identical "deck builder
+digital marketing" sponsored page, and JLC Online — an actual trade publication with editorial
+standards — holds two of the top results on "marketing for deck builders" with staff-written pieces.
+JLC is the first genuinely editorial, non-agency outlet to surface in this niche in months.
+
+**Shipped this week.** 23 commits. Four Improver passes on live pages (pay-per-appointment title
+retarget, a full-funnel Meta section on the Google-vs-Meta comparison, the Angi/HomeAdvisor page
+retargeted to the alternatives queries it actually ranks for, results cards renamed by trade), plus
+ten authority-pipeline rows across two Prospector passes. Zero new pages: the schedule has no
+pending rows left, every one of its 18 is published, and nothing has been staged since row 45 on
+12-14. The gate confirms it, 0 new pages in 7 days against a cap of 3.
+
+**Jobs failing.** The BRAIN publish job has failed on four consecutive runs since 12-25, and the
+Gate + Search Console job failed on 12-25. The publish failures follow from the empty schedule
+rather than from a broken job. The new-page pipeline, not the publisher, is what has stalled.
+
+**Binding constraint: authority and mentions.** Same call as last week, and this week's data narrows
+the case rather than repeating it. The usual rival explanations are ruled out: indexation is not the
+problem, because the pages do appear, repeatedly, and Search Console impressions rose again; thin
+content is not the problem, because the pages that flicker are the deep ones. What the flicker
+pattern actually shows is Google re-deciding where this domain belongs on every crawl, which is what
+a SERP does with a site it has no independent corroboration for. The AI scoreboard says the same
+thing from the other side: 112 cited URLs, three of them MJC's own, none of them anybody else's page
+mentioning MJC. An engine that only reads other people's pages cannot name a brand nobody else
+writes about. Sixteen-plus consecutive Prospector passes have found zero unlinked mentions, the
+listicle lane is saturated at 89 pipelined rows with nothing new addable this week, and the footer
+program went backwards today. The scoreboard will not hold until something outside morejobcalls.com
+says the name.
+
+**Footer credits: 6 of 37 live, and the first regression in the program's history.** apdecks.com,
+verified live as recently as 12-21, no longer completes a TLS handshake, and over http it returns
+the cPanel default placeholder page. DNS still resolves. The WordPress/Flywheel site is no longer
+being served at that domain, so the credit is gone because the site is gone, not because anyone
+edited a footer. Marked `missing` with the evidence in the file. The other six were re-verified
+today and all still carry the credit with the href pointed at the right trade page. Thirty sites
+remain pending deployment, unchanged since 2026-09-28, which is now three full months at single
+digits while the constraint above goes unaddressed.

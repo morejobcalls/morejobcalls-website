@@ -1,6 +1,6 @@
 {
  "_note": "Baseline of rival URLs. The weekly strategist diffs live sitemaps against these lists; anything not present here is a NEW rival page. Sources: deckbuildermarketers.com post/page/learn/case-study sitemaps; www.slamdot.com/sitemap.xml filtered to deck|decking|contractor.",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "baseline_established": "2026-09-14",
  "dbm": [
   "https://deckbuildermarketers.com/",
@@ -282,7 +282,8 @@
   "https://deckbuildermarketers.com/website-design-development/",
   "https://deckbuildermarketers.com/websites/",
   "https://deckbuildermarketers.com/worksheets/",
-  "https://deckbuildermarketers.com/workshop-signup/"
+  "https://deckbuildermarketers.com/workshop-signup/",
+  "https://deckbuildermarketers.com/learn/2027-marketing-system/"
  ],
  "slamdot": [
   "https://www.slamdot.com/blog/13-lead-generation-ideas-to-grow-your-decking-business/",
